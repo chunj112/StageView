@@ -1,0 +1,122 @@
+{
+  "stage_center": {
+    "clear": 1198,
+    "obstructed": 2,
+    "known_seats": {
+      "rear-grandstand-A-1-1": {
+        "by": "left-grandstand-D-2-10",
+        "at": [
+          -19.6056,
+          -17.5612,
+          1.7653
+        ],
+        "in_blocker_space": [
+          -0.0319,
+          -0.268,
+          0.5453
+        ]
+      },
+      "rear-grandstand-D-1-10": {
+        "by": "right-grandstand-A-2-1",
+        "at": [
+          19.6056,
+          -17.5612,
+          1.7653
+        ],
+        "in_blocker_space": [
+          0.0319,
+          -0.268,
+          0.5453
+        ]
+      }
+    },
+    "all_obstructions": {
+      "rear-grandstand-A-1-1": {
+        "by": "left-grandstand-D-2-10",
+        "at": [
+          -19.6056,
+          -17.5612,
+          1.7653
+        ],
+        "in_blocker_space": [
+          -0.0319,
+          -0.268,
+          0.5453
+        ]
+      },
+      "rear-grandstand-D-1-10": {
+        "by": "right-grandstand-A-2-1",
+        "at": [
+          19.6056,
+          -17.5612,
+          1.7653
+        ],
+        "in_blocker_space": [
+          0.0319,
+          -0.268,
+          0.5453
+        ]
+      }
+    }
+  },
+  "led_center": {
+    "clear": 1198,
+    "obstructed": 2,
+    "known_seats": {
+      "rear-grandstand-A-1-1": {
+        "by": "left-grandstand-D-2-10",
+        "at": [
+          -19.6522,
+          -17.5422,
+          1.8165
+        ],
+        "in_blocker_space": [
+          -0.0822,
+          -0.268,
+          0.5965
+        ]
+      },
+      "rear-grandstand-D-1-10": {
+        "by": "right-grandstand-A-2-1",
+        "at": [
+          19.6522,
+          -17.5422,
+          1.8165
+        ],
+        "in_blocker_space": [
+          0.0822,
+          -0.268,
+          0.5965
+        ]
+      }
+    },
+    "all_obstructions": {
+      "rear-grandstand-A-1-1": {
+        "by": "left-grandstand-D-2-10",
+        "at": [
+          -19.6522,
+          -17.5422,
+          1.8165
+        ],
+        "in_blocker_space": [
+          -0.0822,
+          -0.268,
+          0.5965
+        ]
+      },
+      "rear-grandstand-D-1-10": {
+        "by": "right-grandstand-A-2-1",
+        "at": [
+          19.6522,
+          -17.5422,
+          1.8165
+        ],
+        "in_blocker_space": [
+          0.0822,
+          -0.268,
+          0.5965
+        ]
+      }
+    }
+  }
+}

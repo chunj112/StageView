@@ -1,0 +1,79 @@
+{
+  "01-overview": {
+    "seconds": 40.66,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "02-top": {
+    "seconds": 23.41,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "03-chair-detail": {
+    "seconds": 31.86,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "04-stage-detail": {
+    "seconds": 57.59,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "05-vip": {
+    "seconds": 53.77,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "06-premium": {
+    "seconds": 57.57,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "07-left": {
+    "seconds": 62.01,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "08-rear": {
+    "seconds": 56.0,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "09-roof": {
+    "seconds": 71.82,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "10-rear-edge-a": {
+    "seconds": 98.39,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  },
+  "11-rear-edge-d": {
+    "seconds": 123.09,
+    "samples": 20,
+    "scale": 100,
+    "width": 1140,
+    "height": 790
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bytes": 4418276,
+  "meshes": 1368,
+  "nodes": 1372,
+  "extensions": [
+    "KHR_materials_emissive_strength",
+    "EXT_mesh_gpu_instancing"
+  ],
+  "seat_nodes": 5,
+  "seat_meshes": 1,
+  "seat_instances": 1200,
+  "max_position_error_m": 0.0,
+  "max_yaw_error_rad": 1.7743856473018127e-07,
+  "unique_mesh_triangles": 136706,
+  "seat_mesh_triangles": 1620,
+  "embedded_images": [
+    {
+      "name": "StageView \u00b7 original terrain signal",
+      "bytes": 130422,
+      "mime": "image/png"
+    }
+  ],
+  "reopened_mesh_objects": 2567,
+  "reopened_chair_objects": 1200
+}

@@ -1,0 +1,75 @@
+{
+  "source": "StageView-3D01.blend",
+  "layout": {
+    "seat_count": 1200,
+    "sections": {
+      "vip-floor": 240,
+      "premium-floor": 360,
+      "left-grandstand": 200,
+      "right-grandstand": 200,
+      "rear-grandstand": 200
+    },
+    "eye_height_m": 1.2,
+    "max_csv_to_source_m": 0,
+    "max_blender_position_m": 0,
+    "max_forward_vector_error": 1.884864366154897e-07
+  },
+  "blender_version": "5.3.1",
+  "views": [
+    {
+      "render": "01-overview",
+      "camera": "01 · Overview",
+      "scene": "01 | Booking Overview"
+    },
+    {
+      "render": "02-top",
+      "camera": "02 · Top view",
+      "scene": "01 | Booking Overview"
+    },
+    {
+      "render": "03-chair-detail",
+      "camera": "07 · Chair close-up",
+      "scene": "01 | Booking Overview"
+    },
+    {
+      "render": "04-stage-detail",
+      "camera": "08 · Stage close-up",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "05-vip",
+      "camera": "09 · VIP",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "06-premium",
+      "camera": "10 · Premium",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "07-left",
+      "camera": "11 · Left grandstand",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "08-rear",
+      "camera": "12 · Rear grandstand",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "09-roof",
+      "camera": "13 · Look up",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "10-rear-edge-a",
+      "camera": "14 · Rear edge A",
+      "scene": "02 | Concert Interior"
+    },
+    {
+      "render": "11-rear-edge-d",
+      "camera": "15 · Rear edge D",
+      "scene": "02 | Concert Interior"
+    }
+  ]
+}

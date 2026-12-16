@@ -1,0 +1,30 @@
+{
+  "01-overview": {
+    "seconds": 21.36,
+    "samples": 20,
+    "scale": 100,
+    "width": 940,
+    "height": 640
+  },
+  "02-top": {
+    "seconds": 26.92,
+    "samples": 20,
+    "scale": 100,
+    "width": 940,
+    "height": 640
+  },
+  "05-vip": {
+    "seconds": 33.73,
+    "samples": 20,
+    "scale": 100,
+    "width": 940,
+    "height": 640
+  },
+  "08-rear": {
+    "seconds": 37.52,
+    "samples": 20,
+    "scale": 100,
+    "width": 940,
+    "height": 640
+  }
+}
