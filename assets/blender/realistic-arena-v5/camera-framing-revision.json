@@ -1,0 +1,31 @@
+{
+  "before": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1",
+  "after": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5",
+  "rerender": [
+    "01-top",
+    "02-overview",
+    "05-floor-seat",
+    "06-grandstand-seat"
+  ],
+  "only_change": "orthographic overview scale and chair close-up lens for 16:9 framing",
+  "meters": {
+    "TOP_VIEW": [
+      103.0,
+      123.84519958496094
+    ],
+    "DEFAULT_OVERVIEW": [
+      120.0,
+      156.34078979492188
+    ]
+  },
+  "lens_mm": {
+    "FLOOR_SEAT_CLOSEUP": [
+      34.0,
+      25.945039749145508
+    ],
+    "GRANDSTAND_SEAT_CLOSEUP": [
+      34.0,
+      23.95887565612793
+    ]
+  }
+}

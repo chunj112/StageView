@@ -1,0 +1,12 @@
+{
+  "assetVersion": "3D.06-v1",
+  "layoutVersion": "stageview-arena-v1",
+  "blenderVersion": "5.3.1",
+  "reviewFile": "realistic-arena-v5/stageview-master-review-v1.blend",
+  "approvedFile": "realistic-arena-v6/stageview-master-approved-v1.blend",
+  "approvedSha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5",
+  "approvedAt": "2026-12-16T13:41:00+07:00",
+  "seatCount": 1200,
+  "sectionCount": 5,
+  "blockCount": 17
+}

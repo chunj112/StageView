@@ -1,0 +1,121 @@
+{
+  "01-top": {
+    "seconds": 45.49,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5"
+  },
+  "02-overview": {
+    "seconds": 36.31,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5"
+  },
+  "03-side": {
+    "seconds": 16.48,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "04-stage": {
+    "seconds": 49.51,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "05-floor-seat": {
+    "seconds": 64.2,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5"
+  },
+  "06-grandstand-seat": {
+    "seconds": 71.79,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5"
+  },
+  "07-ceiling": {
+    "seconds": 62.98,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "08-vip": {
+    "seconds": 51.71,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "09-premium": {
+    "seconds": 58.57,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "10-left": {
+    "seconds": 59.78,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "11-right": {
+    "seconds": 60.38,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "12-rear": {
+    "seconds": 54.79,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "13-look-left": {
+    "seconds": 53.97,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "14-look-right": {
+    "seconds": 54.42,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "15-look-back": {
+    "seconds": 66.7,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "16-rear-edge-a": {
+    "seconds": 110.38,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  },
+  "17-rear-edge-d": {
+    "seconds": 96.52,
+    "samples": 8,
+    "width": 1920,
+    "height": 1080,
+    "master_sha256": "478772eba1f6aceea90f49c462d6942ac9c0d30702732a4ea8b26b9c47bd10f1"
+  }
+}

@@ -15,3 +15,5 @@ Phase 05 đưa arena vào website concert tiếng Việt với chọn ghế 3D/2
 Phase 06 nối website với SQL Server và Socket.IO. Giữ ghế, hết hạn, thanh toán mô phỏng và vé chạy trên cơ sở dữ liệu test riêng.
 
 Phase 07 thêm callback mock có chữ ký, vé QR, đối soát thanh toán đến muộn và check-in có audit.
+
+3D.07 tích hợp bộ GLB đã duyệt vào trang đặt vé với chọn block, camera tầm mắt và phương án dự phòng 3D cũ, 2D hoặc danh sách. Chờ chủ dự án nghiệm thu. [Báo cáo 3D.07](docs/3D_07_REPORT.md)

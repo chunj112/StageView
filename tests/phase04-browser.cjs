@@ -4,7 +4,7 @@ const { join } = require('node:path');
 const { setTimeout: delay } = require('node:timers/promises');
 const { withChrome, until } = require('./phase03-browser.cjs');
 
-const landing = 'http://127.0.0.1:5173/preview';
+const landing = (process.env.STAGEVIEW_SITE_URL ?? 'http://127.0.0.1:5173') + '/preview';
 const same = (a, b) =>
   a.every((value, index) => Math.abs(value - b[index]) < 1e-6);
 

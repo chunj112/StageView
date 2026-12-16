@@ -1,10 +1,16 @@
-import { MathUtils, type PerspectiveCamera } from 'three';
+import { Euler, MathUtils, type PerspectiveCamera } from 'three';
 import { useCameraState } from '../camera/cameraStateMachine';
 import {
-  lookDirection,
   pitchLimit,
   stageLookAngles,
 } from '../camera/seatedPose';
+
+const keyTurns: Record<string, [number, number]> = {
+  ArrowLeft: [0.085, 0],
+  ArrowRight: [-0.085, 0],
+  ArrowUp: [0, 0.085],
+  ArrowDown: [0, -0.085],
+};
 
 export function connectSeatedLook(
   canvas: HTMLCanvasElement,
@@ -13,24 +19,53 @@ export function connectSeatedLook(
 ) {
   const listeners = new AbortController();
   const { signal } = listeners;
-  let angles = { yaw: 0, pitch: 0 };
+  const rotation = new Euler(0, 0, 0, 'YXZ');
+  let yaw = 0;
+  let pitch = 0;
+  let targetYaw = 0;
+  let targetPitch = 0;
+  let pending = false;
   let pointer: { id: number; x: number; y: number } | null = null;
   const active = () => {
     const { view, moving } = useCameraState.getState();
     return view.mode === 'SEAT_VIEW' && !moving;
   };
   const apply = () => {
-    camera.lookAt(lookDirection(angles.yaw, angles.pitch).add(camera.position));
-    invalidate();
+    camera.quaternion.setFromEuler(rotation.set(pitch, -yaw, 0));
   };
   const aim = () => {
-    angles = stageLookAngles(camera.position);
+    const angles = stageLookAngles(camera.position);
+    yaw = targetYaw = angles.yaw;
+    pitch = targetPitch = angles.pitch;
+    pending = false;
     apply();
+    invalidate();
   };
   const turn = (dx: number, dy: number) => {
-    angles.yaw = (angles.yaw - dx) % (Math.PI * 2);
-    angles.pitch = MathUtils.clamp(angles.pitch + dy, -pitchLimit, pitchLimit);
+    targetYaw -= dx;
+    targetPitch = MathUtils.clamp(targetPitch + dy, -pitchLimit, pitchLimit);
+    pending = true;
+    invalidate();
+  };
+  const snapToTarget = () => {
+    yaw = targetYaw %= Math.PI * 2;
+    pitch = targetPitch;
+    pending = false;
+  };
+  const update = (delta: number) => {
+    if (!pending || !active()) return;
+    const blend = 1 - Math.exp(-Math.min(delta, .1) / .024);
+    yaw += (targetYaw - yaw) * blend;
+    pitch += (targetPitch - pitch) * blend;
+    pending = Math.abs(targetYaw - yaw) + Math.abs(targetPitch - pitch) > .001;
+    if (!pending) snapToTarget();
     apply();
+    if (pending) invalidate();
+  };
+  const cancel = () => {
+    if (pointer && canvas.hasPointerCapture(pointer.id)) canvas.releasePointerCapture(pointer.id);
+    pointer = null;
+    pending = false;
   };
 
   canvas.tabIndex = 0;
@@ -74,19 +109,16 @@ export function connectSeatedLook(
   canvas.addEventListener(
     'keydown',
     (event) => {
-      const directions: Record<string, [number, number]> = {
-        ArrowLeft: [0.085, 0],
-        ArrowRight: [-0.085, 0],
-        ArrowUp: [0, 0.085],
-        ArrowDown: [0, -0.085],
-      };
-      const direction = directions[event.key];
+      const direction = keyTurns[event.key];
       if (!active() || !direction) return;
       event.preventDefault();
       turn(...direction);
+      // Discrete keyboard steps stay immediate. Pointer drags are batched.
+      snapToTarget();
+      apply();
     },
     { signal },
   );
 
-  return { aim, dispose: () => listeners.abort() };
+  return { aim, update, cancel, dispose: () => { cancel(); listeners.abort(); } };
 }

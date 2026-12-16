@@ -43,11 +43,11 @@ Kiểm thử giao diện trên Chrome 158 headless, WebGL 2 qua ANGLE Direct3D 1
 
 ## Ảnh nghiệm thu
 
-- [Chọn ghế VIP và thông tin nhanh](references/phase-03/seat-selection.png)
-- [Góc nhìn từ ghế VIP sát sân khấu](references/phase-03/seat-view-vip.png)
-- [Góc nhìn từ hàng cao khán đài sau](references/phase-03/seat-view-grandstand.png)
-- [Chọn ghế trong khung mobile mô phỏng](references/phase-03/mobile-seat-selection.png)
-- [Góc nhìn ghế trong khung mobile mô phỏng](references/phase-03/seat-view-mobile.png)
+- Chọn ghế VIP và thông tin nhanh (ngoài snapshot public)
+- Góc nhìn từ ghế VIP sát sân khấu (ngoài snapshot public)
+- Góc nhìn từ hàng cao khán đài sau (ngoài snapshot public)
+- Chọn ghế trong khung mobile mô phỏng (ngoài snapshot public)
+- Góc nhìn ghế trong khung mobile mô phỏng (ngoài snapshot public)
 
 ## Giới hạn
 

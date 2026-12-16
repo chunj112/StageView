@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   ArrowRight,
   Box,
+  ChevronRight,
   Crosshair,
   Eye,
   Grid2X2,
@@ -15,7 +16,7 @@ import {
   SlidersHorizontal,
   X,
 } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, navigate } from '../app/router';
 import {
   Badge,
@@ -58,9 +59,9 @@ import {
 } from '../features/booking/seatFilters';
 import { useCameraState } from '../features/venue3d/camera/cameraStateMachine';
 import { stageDistance } from '../features/venue3d/camera/seatedPose';
-import { useAssetStatus } from '../features/venue3d/assets/useArenaAsset';
 import { GraphicsControl } from '../features/venue3d/graphics/GraphicsControl';
-import { VenueViewport } from '../features/venue3d/scene/VenueViewport';
+import { VenueViewport, type VenueAssetStatus } from '../features/venue3d/scene/VenueViewport';
+import type { SectionHit } from '../features/venue3d/seating/SectionTargets';
 import { seatById } from '../features/venue3d/seating/demoInventory';
 import {
   seatsByInstance,
@@ -194,7 +195,9 @@ function SeatInfo({ seat, offer }: { seat: Seat; offer: Offer }) {
         {visibility?.id === seat.id && (
           <div>
             <dt>Tầm nhìn mô phỏng</dt>
-            <dd>{visibilityLabels[visibility.result]}</dd>
+            <dd data-visibility-blockers={JSON.stringify(visibility.blockers ?? [])}>
+              {visibilityLabels[visibility.result]}
+            </dd>
           </div>
         )}
       </dl>
@@ -205,6 +208,10 @@ function SeatInfo({ seat, offer }: { seat: Seat; offer: Offer }) {
 export function BookingPage({ event }: { event: Concert }) {
   const [preferredMode, setMode] = useState<MapMode>('3d');
   const [supported, setSupported] = useState(true);
+  const [arena, setArena] = useState<VenueAssetStatus>({ phase: 'loading' });
+  const [layoutBlocked, setLayoutBlocked] = useState(false);
+  const [retry, setRetry] = useState(0);
+  const [hoverBlock, setHoverBlock] = useState<SectionHit | null>(null);
   const [filters, setFilters] = useState(defaultSeatFilters);
   const [filterOpen, setFilterOpen] = useState(false);
   const [sheet, setSheet] = useState(false);
@@ -222,9 +229,13 @@ export function BookingPage({ event }: { event: Concert }) {
   const selection = useSeatSelectionStore();
   const camera = useCameraState((state) => state.view);
   const moving = useCameraState((state) => state.moving);
-  const asset = useAssetStatus((state) => state.lineArray);
+  const cameraRequest = useCameraState((state) => state.request);
+  const map = useCameraState((state) => state.map);
   const mode = !supported && preferredMode === '3d' ? 'list' : preferredMode;
   const seated = mode === '3d' && camera.mode === 'SEAT_VIEW';
+  const cameraPhase = moving
+    ? cameraRequest?.kind === 'map' && cameraRequest.view.mode === 'SECTION' ? 'SECTION_TRANSITION' : 'SEAT_TRANSITION'
+    : seated ? 'FIRST_PERSON' : camera.mode === 'SECTION' ? 'SECTION_FOCUS' : 'ARENA_OVERVIEW';
 
   useEffect(() => {
     if (previousEvent !== event.id) {
@@ -295,7 +306,7 @@ export function BookingPage({ event }: { event: Concert }) {
   const unavailable = selection.order.some(
     (id) => offers.get(id)?.status !== 'AVAILABLE',
   );
-  const inventoryBlocked = apiEnabled && !live.ready;
+  const inventoryBlocked = (apiEnabled && !live.ready) || layoutBlocked;
   const availability = useMemo(
     () => new Map(Array.from(offers, ([id, data]) => [id, data.status])),
     [offers],
@@ -309,6 +320,57 @@ export function BookingPage({ event }: { event: Concert }) {
     (sum, id) => sum + (offers.get(id)?.price ?? 0),
     0,
   );
+  const statistics = (sectionId: string, blockId?: string) => {
+    const rows = seatsByInstance.filter(item =>
+      item.sectionId === sectionId && (!blockId || item.blockId === blockId));
+    const prices: number[] = [];
+    let available = 0;
+    for (const row of rows) {
+      const data = offers.get(row.id);
+      if (!data) continue;
+      prices.push(data.price);
+      if (data.status === 'AVAILABLE') available++;
+    }
+    const low = Math.min(...prices);
+    const high = Math.max(...prices);
+    return { total: rows.length, available, price: !prices.length ? 'Đang đồng bộ giá'
+      : low === high ? priceFormat.format(low) : priceFormat.format(low) + ' – ' + priceFormat.format(high) };
+  };
+
+  const openBlock = useCallback((sectionId: string, blockId: string) => {
+    setFilters(previous => ({ ...previous, section: sectionId }));
+    setHoverBlock(null);
+    useCameraState.getState().section(sectionId, blockId);
+  }, []);
+  const previewClickedSeat = useCallback((id: string) => {
+    setNotice('');
+    if (offers.get(id)?.status === 'AVAILABLE' && !inventoryBlocked) {
+      setSheet(false);
+      useCameraState.getState().preview(id);
+    }
+  }, [offers, inventoryBlocked]);
+  const reportArena = useCallback(({ phase, pending, progress }: VenueAssetStatus) => {
+    setArena({ phase, pending, progress });
+    if (phase === 'mismatch' || phase === 'ready') setLayoutBlocked(phase === 'mismatch');
+  }, []);
+  const bookingInteraction = useMemo(() => ({
+    retry, onStatus: reportArena, onSectionHover: setHoverBlock,
+    onSection: openBlock, onSeat: previewClickedSeat,
+  }), [retry, reportArena, openBlock, previewClickedSeat]);
+  const handleUnavailable = useCallback(() => setSupported(false), []);
+  function overview(top = false) {
+    setHoverBlock(null);
+    setFilters(previous => ({ ...previous, section: '' }));
+    useCameraState.getState().overview(top);
+  }
+
+  function changeMode(nextMode: MapMode, focusTab = false) {
+    setMode(nextMode);
+    if (nextMode !== '3d' &&
+      (camera.mode === 'SEAT_VIEW' || (moving && cameraRequest?.kind === 'seat')))
+      useCameraState.getState().back();
+    if (focusTab) document.getElementById('booking-mode-' + nextMode)?.focus();
+  }
 
   function preview(id: string) {
     selection.focus(id);
@@ -321,7 +383,7 @@ export function BookingPage({ event }: { event: Concert }) {
     setNotice('');
   }
   function confirm() {
-    if (!seat || offer?.status !== 'AVAILABLE') return;
+    if (!seat || offer?.status !== 'AVAILABLE' || inventoryBlocked) return;
     if (selection.order.includes(seat.id)) {
       selection.remove(seat.id);
       setNotice('Đã bỏ ghế khỏi đơn demo.');
@@ -430,6 +492,11 @@ export function BookingPage({ event }: { event: Concert }) {
         ? 'Bỏ ghế'
         : 'Xác nhận ghế'
       : '';
+  const sectionStats = map.mode === 'SECTION' ? statistics(map.sectionId, map.blockId) : null;
+  const filterCount = Object.entries(filters).filter(
+    ([key, value]) => value !== defaultSeatFilters[key as keyof SeatFilters],
+  ).length;
+  const confirming = Boolean(selectedAction && !selection.order.includes(seat?.id ?? ''));
   const seatActions = seat ? (
     <div className="sv-seat-actions">
       {supported && !seated && (
@@ -438,9 +505,9 @@ export function BookingPage({ event }: { event: Concert }) {
         </Button>
       )}
       <Button
-        className="sv-primary"
+        className={selection.order.includes(seat.id) ? 'sv-quiet' : 'sv-primary'}
         onClick={confirm}
-        disabled={!selectedAction}
+        disabled={!selectedAction || inventoryBlocked}
       >
         {selectedAction || 'Ghế không khả dụng'}
       </Button>
@@ -449,7 +516,10 @@ export function BookingPage({ event }: { event: Concert }) {
 
   const summary: ReactNode = (
     <>
-      <h2>Đơn đặt vé demo</h2>
+      <div className="sv-booking-order-heading">
+        <h2>Đơn đặt vé demo</h2>
+        <span>{selection.order.length}/{seatLimit} ghế</span>
+      </div>
       {selection.order.length === 0 ? (
         <p className="sv-muted">Chưa có ghế đã xác nhận.</p>
       ) : (
@@ -475,7 +545,7 @@ export function BookingPage({ event }: { event: Concert }) {
       )}
       <div className="sv-order-total">
         <span>
-          Tổng tiền · {selection.order.length}/{seatLimit} ghế
+          Tổng tiền
         </span>
         <PriceDisplay amount={total} />
       </div>
@@ -511,6 +581,14 @@ export function BookingPage({ event }: { event: Concert }) {
           {live.error && <Button onClick={live.refresh}>Thử lại</Button>}
         </div>
       )}
+      {layoutBlocked && (
+        <div className="sv-booking-live" role="alert">
+          Phiên bản mô hình 3D không khớp dữ liệu ghế. Tạm dừng xác nhận và đặt vé trong lúc đồng bộ.
+          <Button onClick={() => { setRetry(value => value + 1); if (apiEnabled) live.refresh(); }}>
+            Đồng bộ lại
+          </Button>
+        </div>
+      )}
       {unavailable && selection.order.length > 0 && live.ready && (
         <div className="sv-booking-live" role="alert">
           Có ghế trong đơn đã bị giữ hoặc bán. Hãy bỏ ghế đó để tiếp tục.
@@ -523,20 +601,17 @@ export function BookingPage({ event }: { event: Concert }) {
           aria-label="Khu vực chọn ghế"
         >
           <div className="sv-viewer-head">
-            <div className="sv-modes" aria-label="Chế độ sơ đồ">
+            <div className="sv-modes" role="group" aria-label="Chế độ sơ đồ">
               {modes.map(({ id, label, icon: Icon }) => (
                 <Button
                   key={id}
+                  id={'booking-mode-' + id}
                   className="sv-quiet"
                   aria-pressed={mode === id}
                   disabled={id === '3d' && !supported}
-                  onClick={() => {
-                    setMode(id);
-                    if (id !== '3d' && camera.mode === 'SEAT_VIEW')
-                      useCameraState.getState().back();
-                  }}
+                  onClick={() => changeMode(id)}
                 >
-                  <Icon size={16} />
+                  <Icon size={16} aria-hidden="true" />
                   {label}
                 </Button>
               ))}
@@ -545,9 +620,12 @@ export function BookingPage({ event }: { event: Concert }) {
               <Button
                 className="sv-quiet"
                 onClick={() => setFilterOpen(true)}
+                aria-label="Bộ lọc"
+                aria-description={filterCount > 0 ? filterCount + ' bộ lọc đang dùng' : undefined}
                 title="Mở bộ lọc"
               >
                 <SlidersHorizontal size={16} /> Bộ lọc
+                {filterCount > 0 && <span className="sv-booking-filter-count" aria-hidden="true">{filterCount}</span>}
               </Button>
               <IconButton
                 label={expanded ? 'Thoát toàn màn hình' : 'Toàn màn hình'}
@@ -563,24 +641,41 @@ export function BookingPage({ event }: { event: Concert }) {
               className={`sv-canvas ${mode === '3d' ? '' : 'sv-canvas-hidden'}`}
               aria-hidden={mode !== '3d'}
               inert={mode !== '3d'}
+              data-arena-asset={arena.phase}
+              data-arena-pending={Boolean(arena.pending)}
+              data-venue-mode={cameraPhase}
             >
               <VenueViewport
                 matching={matches}
-                availability={apiEnabled ? availability : undefined}
+                availability={availability}
                 vietnamese
-                onUnavailable={() => setSupported(false)}
+                onUnavailable={handleUnavailable}
+                booking={bookingInteraction}
               />
               {mode === '3d' && (
                 <div className="sv-viewer-badge" role="status">
                   <Badge tone="purple">
                     {moving
-                      ? 'Đang chuyển góc nhìn'
+                      ? cameraRequest?.kind === 'seat' ? 'Đang vào góc nhìn ghế'
+                        : cameraRequest?.kind === 'back' ? 'Đang về sơ đồ' : 'Đang chuyển góc nhìn'
                       : seated
                         ? `Góc nhìn · ${camera.seatId}`
                         : camera.mode === 'SECTION'
-                          ? sectionName(camera.sectionId)
+                          ? sectionName(camera.sectionId) + (camera.blockId ? ' · ' + camera.blockId.split('-').at(-1) : '')
                           : 'Toàn cảnh arena'}
                   </Badge>
+                </div>
+              )}
+              {hoverBlock && mode === '3d' && camera.mode === 'OVERVIEW' && (
+                <div className="sv-booking-hover" style={{
+                  left: 'min(' + (hoverBlock.x + 12) + 'px, 100% - 218px)',
+                  top: 'min(' + (hoverBlock.y + 13) + 'px, 100% - 98px)',
+                }}>
+                  <Tooltip>
+                    <strong>{sectionName(hoverBlock.sectionId)} · {hoverBlock.id.split('-').at(-1)}</strong>
+                    <span>{statistics(hoverBlock.sectionId, hoverBlock.id).available} ghế còn trống</span>
+                    <span>{statistics(hoverBlock.sectionId, hoverBlock.id).price}</span>
+                  </Tooltip>
                 </div>
               )}
               {hovered && hoverOffer && selection.hover && (
@@ -604,16 +699,22 @@ export function BookingPage({ event }: { event: Concert }) {
                   </Tooltip>
                 </div>
               )}
-              {mode === '3d' && asset?.phase === 'loading' && (
+              {mode === '3d' && (arena.phase === 'loading' || arena.pending) && (
                 <p className="arena-asset-status" role="status">
-                  Đang tải mô hình loa
-                  {asset.percent == null ? '…' : ` · ${asset.percent}%`}
+                  {seated || (moving && cameraRequest?.kind === 'seat')
+                    ? 'Đang chuẩn bị góc nhìn tại ghế'
+                    : 'Đang tải mô hình arena'}{arena.progress ? ' · ' + arena.progress : '…'}
                 </p>
               )}
-              {mode === '3d' && asset?.phase === 'fallback' && (
-                <p className="arena-asset-status" role="status">
-                  Đang dùng mô hình loa dự phòng
-                </p>
+              {mode === '3d' && (arena.phase === 'fallback' || arena.phase === 'mismatch') && (
+                <div className="arena-asset-status sv-arena-alternatives">
+                  <p role="status">Đang dùng mô hình 3D dự phòng.</p>
+                  <div>
+                    <button type="button" className="sv-inline" onClick={() => changeMode('2d', true)}>Chọn trên sơ đồ 2D</button>
+                    <button type="button" className="sv-inline" onClick={() => changeMode('list', true)}>Mở danh sách ghế</button>
+                    <button type="button" className="sv-inline" onClick={() => setRetry(value => value + 1)}>Thử lại mô hình</button>
+                  </div>
+                </div>
               )}
             </div>
             {mode === '2d' && (
@@ -630,10 +731,10 @@ export function BookingPage({ event }: { event: Concert }) {
             {mode === 'list' && (
               <>
                 {!supported && (
-                  <p className="sv-fallback" role="status">
-                    WebGL không khả dụng. Bạn có thể chọn ghế bằng danh sách
-                    hoặc sơ đồ 2D.
-                  </p>
+                  <div className="sv-fallback">
+                    <p role="status">WebGL không khả dụng. Bạn vẫn có thể chọn ghế.</p>
+                    <button type="button" className="sv-inline" onClick={() => changeMode('2d', true)}>Chọn trên sơ đồ 2D</button>
+                  </div>
                 )}
                 <SeatList
                   matching={matching}
@@ -646,6 +747,7 @@ export function BookingPage({ event }: { event: Concert }) {
             )}
           </div>
           <div className="sv-camera-bar">
+            <div className="sv-booking-camera-tools" role="group" aria-label="Điều khiển góc nhìn">
             {mode === '3d' &&
               (seated ? (
                 <>
@@ -680,14 +782,14 @@ export function BookingPage({ event }: { event: Concert }) {
                 <>
                   <Button
                     className="sv-quiet"
-                    onClick={() => useCameraState.getState().overview(false)}
+                    onClick={() => overview()}
                   >
                     <Box size={16} /> Toàn cảnh
                   </Button>
                   <IconButton
                     label="Nhìn từ trên"
                     icon={Scan}
-                    onClick={() => useCameraState.getState().overview(true)}
+                    onClick={() => overview(true)}
                   />
                   <IconButton
                     label="Phóng to 3D"
@@ -702,10 +804,12 @@ export function BookingPage({ event }: { event: Concert }) {
                   <IconButton
                     label="Đặt lại camera"
                     icon={RotateCcw}
-                    onClick={() => useCameraState.getState().overview()}
+                    onClick={() => overview()}
                   />
                 </>
               ))}
+            </div>
+            <div className="sv-booking-camera-options">
             {mode === '3d' && <GraphicsControl vietnamese />}
             {!seated && (
               <Select
@@ -722,6 +826,7 @@ export function BookingPage({ event }: { event: Concert }) {
                 ))}
               </Select>
             )}
+            </div>
             <p>
               {seated
                 ? 'Kéo để nhìn xung quanh · Tầm nhìn là mô phỏng'
@@ -734,8 +839,17 @@ export function BookingPage({ event }: { event: Concert }) {
           </div>
         </section>
 
-        <aside className="sv-booking-side">
-          <Card>
+        <aside className="sv-booking-side" aria-label="Thông tin lựa chọn và đơn đặt vé">
+          <Card className="sv-booking-selection">
+            {mode === '3d' && map.mode === 'SECTION' && sectionStats && (
+              <div className="sv-booking-sector">
+                <p className="sv-booking-path">
+                  <span>Toàn cảnh</span><ChevronRight size={13} aria-hidden="true" />
+                  <strong>{sectionName(map.sectionId)}{map.blockId ? ' · Block ' + map.blockId.split('-').at(-1) : ''}</strong>
+                </p>
+                {!seated && <p>{sectionStats.available}/{sectionStats.total} ghế còn trống · {sectionStats.price}</p>}
+              </div>
+            )}
             <h2>{seated ? 'Góc nhìn tại ghế' : 'Thông tin ghế'}</h2>
             {seat && offer ? (
               <>
@@ -744,11 +858,14 @@ export function BookingPage({ event }: { event: Concert }) {
               </>
             ) : (
               <p className="sv-muted">
-                Chọn một ghế trên sơ đồ để xem giá và góc nhìn.
+                {mode === '3d' && map.mode === 'OVERVIEW'
+                  ? 'Chọn một khu trên mô hình hoặc trong danh sách Khu vực để xem từng ghế.'
+                  : 'Chọn một ghế để xem giá, tình trạng và góc nhìn.'}
               </p>
             )}
           </Card>
-          <Card>
+          <Card className="sv-booking-order">{summary}</Card>
+          {!seated && <div className="sv-booking-map-key">
             <h2>Hạng ghế</h2>
             <ul className="sv-legend">
               {(Object.keys(seatCategoryColors) as SeatCategory[]).map(
@@ -765,12 +882,19 @@ export function BookingPage({ event }: { event: Concert }) {
             <p className="sv-muted" role="status">
               {matching.length} ghế phù hợp
             </p>
-          </Card>
-          <Card>{summary}</Card>
+            {mode === '3d' && map.mode === 'SECTION' && <p className="sv-muted">= Đang giữ · × Đã bán · □ Đã khóa</p>}
+          </div>}
           {notice && <Toast>{notice}</Toast>}
         </aside>
       </div>
       <div className="sv-mobile-actions">
+        <div className="sv-mobile-booking-summary">
+          <span>{seat ? seat.id : 'Đơn đặt vé'} <small>· {selection.order.length}/{seatLimit} ghế</small></span>
+          <span className="sv-mobile-booking-price">
+            <small>{confirming ? 'Giá ghế' : 'Tổng tiền'}</small>{' '}
+            <PriceDisplay amount={confirming && offer ? offer.price : total} />
+          </span>
+        </div>
         <Button className="sv-quiet" onClick={() => setSheet(true)}>
           <ArrowDown size={15} />{' '}
           {seat ? 'Chi tiết ghế' : `Đã chọn ${selection.order.length} ghế`}
@@ -782,8 +906,8 @@ export function BookingPage({ event }: { event: Concert }) {
             onClick={() => preview(seat.id)}
           />
         )}
-        {selectedAction && !selection.order.includes(seat?.id ?? '') ? (
-          <Button className="sv-primary" onClick={confirm}>
+        {confirming ? (
+          <Button className="sv-primary" disabled={inventoryBlocked} onClick={confirm}>
             {selectedAction}
           </Button>
         ) : (
@@ -812,7 +936,7 @@ export function BookingPage({ event }: { event: Concert }) {
               {seatActions}
             </>
           )}
-          {summary}
+          <div className="sv-booking-sheet-order">{summary}</div>
           {notice && <Toast>{notice}</Toast>}
         </BottomSheet>
       )}

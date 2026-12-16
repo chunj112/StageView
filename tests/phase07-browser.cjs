@@ -84,6 +84,12 @@ async function scenario({ ev, send, clickPoint, errors, setMetrics }) {
     () => ev('Boolean(document.querySelector("canvas[data-engine]"))'),
     "WebGL arena",
   );
+  await ev(`(() => {
+    const section = document.querySelector('#booking-section');
+    section.value='vip-floor';
+    section.dispatchEvent(new Event('change',{bubbles:true}));
+  })()`);
+  await until(() => ev('document.querySelector(".sv-canvas").dataset.venueMode === "SECTION_FOCUS"'), "VIP section focus");
   const point = await until(
     () =>
       ev(String.raw`(async()=>{
@@ -107,7 +113,9 @@ async function scenario({ ev, send, clickPoint, errors, setMetrics }) {
         if(document.elementFromPoint(x,py)!==canvas)continue;
         ray.setFromCamera(new three.Vector2((x-rect.left)*2/rect.width-1,1-(py-rect.top)*2/rect.height),camera);
         const front=ray.intersectObject(arena,true)[0];
-        if(front?.instanceId===i&&front.object.name.startsWith('Seat '))return {id:s.id,x,y:py};
+        const picked=front?.object.userData.seatIds?.[front.instanceId]??
+          (front?.object.name.startsWith('Seat ')?seatsByInstance[front.instanceId]?.id:undefined);
+        if(picked===s.id)return {id:s.id,x,y:py};
       }
     }
     return null;
@@ -123,7 +131,6 @@ async function scenario({ ev, send, clickPoint, errors, setMetrics }) {
       ),
     "correct picked Seat ID",
   );
-  await label("Xem góc nhìn");
   await text("Góc nhìn · " + point.id);
   await label("Xác nhận ghế");
   await label("Tiếp tục đặt vé");

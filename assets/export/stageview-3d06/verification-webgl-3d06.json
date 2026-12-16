@@ -1,0 +1,48 @@
+{
+  "threeRevision": "183",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "assets": 15,
+  "seats": 1200,
+  "loadingErrors": [],
+  "blockers": {
+    "booking": {
+      "rear-grandstand-A-1-1/stage_center": "left-grandstand-D-2-10",
+      "rear-grandstand-A-1-1/led_center": "left-grandstand-D-2-10",
+      "rear-grandstand-D-1-10/stage_center": "right-grandstand-A-2-1",
+      "rear-grandstand-D-1-10/led_center": "right-grandstand-A-2-1"
+    },
+    "bookingOverview": {
+      "rear-grandstand-A-1-1/stage_center": "left-grandstand-D-2-10",
+      "rear-grandstand-A-1-1/led_center": "left-grandstand-D-2-10",
+      "rear-grandstand-D-1-10/stage_center": "right-grandstand-A-2-1",
+      "rear-grandstand-D-1-10/led_center": "right-grandstand-A-2-1"
+    },
+    "concert": {
+      "rear-grandstand-A-1-1/stage_center": "left-grandstand-D-2-10",
+      "rear-grandstand-A-1-1/led_center": "left-grandstand-D-2-10",
+      "rear-grandstand-D-1-10/stage_center": "right-grandstand-A-2-1",
+      "rear-grandstand-D-1-10/led_center": "right-grandstand-A-2-1"
+    }
+  },
+  "modes": [
+    {
+      "id": "booking",
+      "calls": 126,
+      "triangles": 12631936,
+      "roof": false
+    },
+    {
+      "id": "bookingOverview",
+      "calls": 126,
+      "triangles": 3363136,
+      "roof": false
+    },
+    {
+      "id": "concert",
+      "calls": 132,
+      "triangles": 12792424,
+      "roof": true
+    }
+  ]
+}

@@ -67,12 +67,12 @@ Chrome 158 headless trên Windows, WebGL 2 qua ANGLE Direct3D 11/Intel UHD Graph
 
 | Desktop | Mobile mô phỏng |
 | --- | --- |
-| [Trang chủ](references/phase-05/desktop-home.png) | [Trang chủ](references/phase-05/mobile-home.png) |
-| [Chi tiết sự kiện](references/phase-05/desktop-event.png) | [Sơ đồ 2D](references/phase-05/mobile-map.png) |
-| [Chọn ghế 3D](references/phase-05/desktop-booking.png) | [Góc nhìn tại ghế](references/phase-05/mobile-seat-view.png) |
-| [Góc nhìn tại ghế](references/phase-05/desktop-seat-view.png) | [Bottom sheet và đơn đặt vé](references/phase-05/mobile-bottom-sheet.png) |
-| [Checkout](references/phase-05/desktop-checkout.png) | [Vé của tôi](references/phase-05/mobile-tickets.png) |
-| [Vé demo và QR](references/phase-05/desktop-ticket.png) | |
+| Trang chủ (ngoài snapshot public) | Trang chủ (ngoài snapshot public) |
+| Chi tiết sự kiện (ngoài snapshot public) | Sơ đồ 2D (ngoài snapshot public) |
+| Chọn ghế 3D (ngoài snapshot public) | Góc nhìn tại ghế (ngoài snapshot public) |
+| Góc nhìn tại ghế (ngoài snapshot public) | Bottom sheet và đơn đặt vé (ngoài snapshot public) |
+| Checkout (ngoài snapshot public) | Vé của tôi (ngoài snapshot public) |
+| Vé demo và QR (ngoài snapshot public) | |
 
 ## Giới hạn
 

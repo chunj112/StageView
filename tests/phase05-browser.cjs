@@ -146,6 +146,12 @@ async function scenario({ ev, send, errors, mouse, clickPoint, setMetrics }) {
     "exit fullscreen",
   );
 
+  await ev(`(() => {
+    const section = document.querySelector('#booking-section');
+    section.value='vip-floor';
+    section.dispatchEvent(new Event('change',{bubbles:true}));
+  })()`);
+  await until(() => ev('document.querySelector(".sv-canvas").dataset.venueMode === "SECTION_FOCUS"'), 'VIP section focus');
   const target = await ev(`(async () => {
     const from = (part) => performance.getEntriesByType('resource').find(e => e.name.includes(part)).name;
     const three = await import(from('/three.js?'));
@@ -170,7 +176,9 @@ async function scenario({ ev, send, errors, mouse, clickPoint, setMetrics }) {
         if (document.elementFromPoint(x,py) !== canvas) continue;
         ray.setFromCamera(new three.Vector2((x-bounds.left)/bounds.width*2-1,1-(py-bounds.top)/bounds.height*2),camera);
         const first = ray.intersectObject(scene,true)[0];
-        if (first?.object.name.startsWith('Seat ') && first?.instanceId === i) return {id:seat.id,x,y:py};
+        const picked = first?.object.userData.seatIds?.[first.instanceId] ??
+          (first?.object.name.startsWith('Seat ') ? seatsByInstance[first.instanceId]?.id : undefined);
+        if (picked === seat.id) return {id:seat.id,x,y:py};
       }
     }
     return null;

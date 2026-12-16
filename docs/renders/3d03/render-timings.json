@@ -1,0 +1,74 @@
+{
+  "03-floor-seat": {
+    "seconds": 11.29,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "04-grandstand-seat": {
+    "seconds": 10.76,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "05-stage": {
+    "seconds": 16.08,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "01-overview": {
+    "seconds": 6.08,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "02-top": {
+    "seconds": 7.21,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "06-vip": {
+    "seconds": 16.57,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "07-premium": {
+    "seconds": 17.15,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "08-left": {
+    "seconds": 19.37,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "09-right": {
+    "seconds": 20.26,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "10-rear": {
+    "seconds": 22.05,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "11-rear-edge-a": {
+    "seconds": 21.48,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  },
+  "12-rear-edge-d": {
+    "seconds": 23.25,
+    "samples": 12,
+    "width": 900,
+    "height": 624
+  }
+}

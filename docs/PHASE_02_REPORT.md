@@ -33,12 +33,12 @@ Ghế sàn ở cao độ 0 m. Khán đài có năm bậc từ 0,54 m đến 3,26
 
 | Góc nhìn | Ảnh |
 | --- | --- |
-| Isometric overview | [Toàn bộ Development Preview](references/phase-02/overview.png) |
-| Top view | [Mặt bằng và các block ghế](references/phase-02/top.png) |
-| Front view | [Góc chính diện hướng về sân khấu](references/phase-02/front.png) |
-| Side view | [Góc ngang nhìn qua khán đài](references/phase-02/side.png) |
-| Close-up stage | [Sân khấu, LED, truss và runway](references/phase-02/stage.png) |
-| Close-up seating | [Ghế, bậc, cầu thang và lan can](references/phase-02/seating.png) |
+| Isometric overview | Toàn bộ Development Preview (ngoài snapshot public) |
+| Top view | Mặt bằng và các block ghế (ngoài snapshot public) |
+| Front view | Góc chính diện hướng về sân khấu (ngoài snapshot public) |
+| Side view | Góc ngang nhìn qua khán đài (ngoài snapshot public) |
+| Close-up stage | Sân khấu, LED, truss và runway (ngoài snapshot public) |
+| Close-up seating | Ghế, bậc, cầu thang và lan can (ngoài snapshot public) |
 
 ## Mã nguồn thay đổi
 

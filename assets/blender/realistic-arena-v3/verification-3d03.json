@@ -1,0 +1,693 @@
+{
+  "stage_dimensions_m": {
+    "Rounded concrete foundation": [
+      62,
+      82,
+      0.9
+    ],
+    "Stage deck": [
+      25,
+      12,
+      1.55
+    ],
+    "Runway": [
+      3.5,
+      10.5,
+      1.545
+    ],
+    "Thrust platform": [
+      5.4,
+      3.7,
+      1.559
+    ]
+  },
+  "scenes": {
+    "01 | Booking Overview": {
+      "seats": 1200,
+      "max_position_m": 0.0,
+      "max_forward_error": 1.884864366154897e-07,
+      "camera_eyes": {
+        "03 · VIP": {
+          "seat_id": "vip-floor-A-2-10",
+          "eye_m": [
+            -7.21999979019165,
+            12.279999732971191,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "04 · Rear grandstand": {
+          "seat_id": "rear-grandstand-B-5-8",
+          "eye_m": [
+            -3.1549999713897705,
+            -26.725000381469727,
+            4.460000038146973
+          ],
+          "error_m": 0.0
+        },
+        "05 · Side seating": {
+          "seat_id": "left-grandstand-C-3-6",
+          "eye_m": [
+            -21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "06 · Ceiling": {
+          "seat_id": "rear-grandstand-C-3-3",
+          "eye_m": [
+            3.1549999713897705,
+            -22.625,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "09 · VIP": {
+          "seat_id": "vip-floor-A-2-10",
+          "eye_m": [
+            -7.21999979019165,
+            12.279999732971191,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "10 · Premium": {
+          "seat_id": "premium-floor-B-6-5",
+          "eye_m": [
+            -0.375,
+            -4.764999866485596,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "11 · Left grandstand": {
+          "seat_id": "left-grandstand-C-3-6",
+          "eye_m": [
+            -21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "12 · Rear grandstand": {
+          "seat_id": "rear-grandstand-B-5-8",
+          "eye_m": [
+            -3.1549999713897705,
+            -26.725000381469727,
+            4.460000038146973
+          ],
+          "error_m": 0.0
+        },
+        "13 · Look up": {
+          "seat_id": "rear-grandstand-C-3-3",
+          "eye_m": [
+            3.1549999713897705,
+            -22.625,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "14 · Rear edge A": {
+          "seat_id": "rear-grandstand-A-1-1",
+          "eye_m": [
+            -20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        },
+        "15 · Rear edge D": {
+          "seat_id": "rear-grandstand-D-1-10",
+          "eye_m": [
+            20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        },
+        "VIP_FIRST_PERSON": {
+          "seat_id": "vip-floor-A-2-10",
+          "eye_m": [
+            -7.21999979019165,
+            12.279999732971191,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "PREMIUM_FIRST_PERSON": {
+          "seat_id": "premium-floor-B-6-5",
+          "eye_m": [
+            -0.375,
+            -4.764999866485596,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "LEFT_GRANDSTAND": {
+          "seat_id": "left-grandstand-C-3-6",
+          "eye_m": [
+            -21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "RIGHT_GRANDSTAND": {
+          "seat_id": "right-grandstand-B-3-5",
+          "eye_m": [
+            21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "REAR_GRANDSTAND": {
+          "seat_id": "rear-grandstand-B-5-8",
+          "eye_m": [
+            -3.1549999713897705,
+            -26.725000381469727,
+            4.460000038146973
+          ],
+          "error_m": 0.0
+        },
+        "REAR_EDGE_A": {
+          "seat_id": "rear-grandstand-A-1-1",
+          "eye_m": [
+            -20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        },
+        "REAR_EDGE_D": {
+          "seat_id": "rear-grandstand-D-1-10",
+          "eye_m": [
+            20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        }
+      },
+      "max_support_gap_m": 0.005000012516975405,
+      "overlapping_footprints": [],
+      "chair_meshes": {
+        "StageView 3D.03 | Upholstered event floor chair": {
+          "triangles": 6016,
+          "signed_volume_m3": 0.03308658624053295,
+          "bounds_z_m": [
+            0.0,
+            0.8450000286102295
+          ],
+          "materials": [
+            "Floor · carbon shell",
+            "Floor · recessed charcoal welt",
+            "Woven seat upholstery",
+            "Gunmetal powder-coated steel",
+            "Seat · anodized hinge",
+            "Floor · rubber glides"
+          ],
+          "users": 600,
+          "manifold": true
+        },
+        "StageView 3D.03 | Fixed folding stand chair": {
+          "triangles": 4144,
+          "signed_volume_m3": 0.029695138493778517,
+          "bounds_z_m": [
+            0.0,
+            0.8460000157356262
+          ],
+          "materials": [
+            "Injection-molded deep navy",
+            "Stand · textured back insert",
+            "Gunmetal powder-coated steel",
+            "Seat · anodized hinge"
+          ],
+          "users": 600,
+          "manifold": true
+        }
+      },
+      "visibility": {
+        "stage_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        },
+        "led_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        }
+      }
+    },
+    "02 | Concert Interior": {
+      "seats": 1200,
+      "max_position_m": 0.0,
+      "max_forward_error": 1.884864366154897e-07,
+      "camera_eyes": {
+        "03 · VIP": {
+          "seat_id": "vip-floor-A-2-10",
+          "eye_m": [
+            -7.21999979019165,
+            12.279999732971191,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "04 · Rear grandstand": {
+          "seat_id": "rear-grandstand-B-5-8",
+          "eye_m": [
+            -3.1549999713897705,
+            -26.725000381469727,
+            4.460000038146973
+          ],
+          "error_m": 0.0
+        },
+        "05 · Side seating": {
+          "seat_id": "left-grandstand-C-3-6",
+          "eye_m": [
+            -21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "06 · Ceiling": {
+          "seat_id": "rear-grandstand-C-3-3",
+          "eye_m": [
+            3.1549999713897705,
+            -22.625,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "09 · VIP": {
+          "seat_id": "vip-floor-A-2-10",
+          "eye_m": [
+            -7.21999979019165,
+            12.279999732971191,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "10 · Premium": {
+          "seat_id": "premium-floor-B-6-5",
+          "eye_m": [
+            -0.375,
+            -4.764999866485596,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "11 · Left grandstand": {
+          "seat_id": "left-grandstand-C-3-6",
+          "eye_m": [
+            -21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "12 · Rear grandstand": {
+          "seat_id": "rear-grandstand-B-5-8",
+          "eye_m": [
+            -3.1549999713897705,
+            -26.725000381469727,
+            4.460000038146973
+          ],
+          "error_m": 0.0
+        },
+        "13 · Look up": {
+          "seat_id": "rear-grandstand-C-3-3",
+          "eye_m": [
+            3.1549999713897705,
+            -22.625,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "14 · Rear edge A": {
+          "seat_id": "rear-grandstand-A-1-1",
+          "eye_m": [
+            -20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        },
+        "15 · Rear edge D": {
+          "seat_id": "rear-grandstand-D-1-10",
+          "eye_m": [
+            20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        },
+        "VIP_FIRST_PERSON": {
+          "seat_id": "vip-floor-A-2-10",
+          "eye_m": [
+            -7.21999979019165,
+            12.279999732971191,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "PREMIUM_FIRST_PERSON": {
+          "seat_id": "premium-floor-B-6-5",
+          "eye_m": [
+            -0.375,
+            -4.764999866485596,
+            1.2000000476837158
+          ],
+          "error_m": 0.0
+        },
+        "LEFT_GRANDSTAND": {
+          "seat_id": "left-grandstand-C-3-6",
+          "eye_m": [
+            -21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "RIGHT_GRANDSTAND": {
+          "seat_id": "right-grandstand-B-3-5",
+          "eye_m": [
+            21.524999618530273,
+            -3.0950000286102295,
+            3.0999999046325684
+          ],
+          "error_m": 0.0
+        },
+        "REAR_GRANDSTAND": {
+          "seat_id": "rear-grandstand-B-5-8",
+          "eye_m": [
+            -3.1549999713897705,
+            -26.725000381469727,
+            4.460000038146973
+          ],
+          "error_m": 0.0
+        },
+        "REAR_EDGE_A": {
+          "seat_id": "rear-grandstand-A-1-1",
+          "eye_m": [
+            -20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        },
+        "REAR_EDGE_D": {
+          "seat_id": "rear-grandstand-D-1-10",
+          "eye_m": [
+            20.024999618530273,
+            -18.524999618530273,
+            1.7400000095367432
+          ],
+          "error_m": 0.0
+        }
+      },
+      "max_support_gap_m": 0.005000012516975405,
+      "overlapping_footprints": [],
+      "chair_meshes": {
+        "StageView 3D.03 | Upholstered event floor chair": {
+          "triangles": 6016,
+          "signed_volume_m3": 0.03308658624053295,
+          "bounds_z_m": [
+            0.0,
+            0.8450000286102295
+          ],
+          "materials": [
+            "Floor · carbon shell",
+            "Floor · recessed charcoal welt",
+            "Woven seat upholstery",
+            "Gunmetal powder-coated steel",
+            "Seat · anodized hinge",
+            "Floor · rubber glides"
+          ],
+          "users": 600,
+          "manifold": true
+        },
+        "StageView 3D.03 | Fixed folding stand chair": {
+          "triangles": 4144,
+          "signed_volume_m3": 0.029695138493778517,
+          "bounds_z_m": [
+            0.0,
+            0.8460000157356262
+          ],
+          "materials": [
+            "Injection-molded deep navy",
+            "Stand · textured back insert",
+            "Gunmetal powder-coated steel",
+            "Seat · anodized hinge"
+          ],
+          "users": 600,
+          "manifold": true
+        }
+      },
+      "visibility": {
+        "stage_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        },
+        "led_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        }
+      }
+    }
+  },
+  "source_sha256": "3e73b0adec2730742c282218c16843c3b77080605488b7bf478b7056baf9405d"
+}

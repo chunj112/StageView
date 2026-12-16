@@ -8,9 +8,9 @@ export function fadeToPose(
 ) {
   return gsap
     .timeline({ onComplete: done })
-    .to(cover, { opacity: 1, duration: 0.34, ease: 'power2.inOut' })
+    .to(cover, { opacity: 1, duration: 0.20, ease: 'power2.inOut' })
     .call(apply)
-    .to(cover, { opacity: 0, duration: 0.54, ease: 'power2.inOut' });
+    .to(cover, { opacity: 0, duration: 0.34, ease: 'power2.inOut' });
 }
 
 export function flyToSection(
@@ -23,6 +23,7 @@ export function flyToSection(
 ) {
   const start = camera.position.clone();
   const from = startTarget.clone();
+  const aim = from.clone();
   const state = { progress: 0 };
   return gsap.to(state, {
     progress: 1,
@@ -33,7 +34,7 @@ export function flyToSection(
       const t = state.progress;
       camera.position.lerpVectors(start, destination, t);
       camera.position.y += Math.sin(Math.PI * t) * 17;
-      camera.lookAt(from.clone().lerp(target, t));
+      camera.lookAt(aim.lerpVectors(from, target, t));
       invalidate();
     },
   });

@@ -13,7 +13,7 @@ interface SelectionState {
   hover: { id: string; x: number; y: number } | null;
   order: string[];
   notice: string;
-  visibility: { id: string; result: Visibility } | null;
+  visibility: { id: string; result: Visibility; blockers?: (string | null)[] } | null;
   focus: (id: string) => void;
   setHover: (hover: SelectionState['hover']) => void;
   setVisibility: (visibility: SelectionState['visibility']) => void;

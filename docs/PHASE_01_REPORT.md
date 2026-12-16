@@ -6,7 +6,7 @@
 - Layout sinh 56 ghế trong hai cụm, cách nhau bởi lối đi 2 m. Hai mesh instancing dùng chung hình học cho các bộ phận ghế. Vị trí tầm mắt lấy từ cao độ hàng.
 - Trang **Concert 3D Preview** có camera overview, điều khiển chuột và cảm ứng, reset, grid trong dev mode, debug và thông báo khi WebGL 2 không khả dụng.
 - [Cây thư mục và quy ước kỹ thuật](ARCHITECTURE.md)
-- [Ảnh chụp trên Chrome ở 1440 × 960](references/stageview-phase-01-preview.png)
+- Ảnh chụp trên Chrome ở 1440 × 960 (ngoài snapshot public)
 
 ## Môi trường và thư viện
 

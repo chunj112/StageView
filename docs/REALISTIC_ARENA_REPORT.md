@@ -2,7 +2,7 @@
 
 ## Bản duyệt Blender
 
-[Mở StageView-3D02.blend](../assets/blender/realistic-arena-v2/StageView-3D02.blend) · [GLB thử nghiệm](../assets/blender/realistic-arena-v2/StageView-3D02-cutaway-preview.glb) · [Script và cách tái lập](../assets/blender/realistic-arena-v2/README.md) · [Nguồn và giấy phép asset](../assets/blender/realistic-arena-v2/SOURCES.md)
+Mở StageView-3D02.blend (ngoài snapshot public) · GLB thử nghiệm (ngoài snapshot public) · [Script và cách tái lập](../assets/blender/realistic-arena-v2/README.md) · [Nguồn và giấy phép asset](../assets/blender/realistic-arena-v2/SOURCES.md)
 
 3D.02 dẫn xuất từ bản 3D.01 do người dùng cung cấp. Bản duyệt có hai scene dùng chung hình học ghế, bậc và sân khấu. **Booking Overview** là cutaway nhìn từ trên với ánh sáng trung tính. **Concert Interior** có vỏ kín, panel tiêu âm, truss, catwalk, đèn dịch vụ và đèn sân khấu.
 
@@ -22,12 +22,12 @@
 
 | Góc nhìn | 3D.01 | 3D.02 |
 | --- | --- | --- |
-| Overview | [Trước](../assets/blender/realistic-arena-v2/before/01-overview.png) | [Sau](../assets/blender/realistic-arena-v2/renders/01-overview.png) |
-| Top | [Trước](../assets/blender/realistic-arena-v2/before/02-top.png) | [Sau](../assets/blender/realistic-arena-v2/renders/02-top.png) |
-| VIP | [Trước](../assets/blender/realistic-arena-v2/before/05-vip.png) | [Sau](../assets/blender/realistic-arena-v2/renders/05-vip.png) |
-| Khán đài sau | [Trước](../assets/blender/realistic-arena-v2/before/08-rear.png) | [Sau](../assets/blender/realistic-arena-v2/renders/08-rear.png) |
+| Overview | Trước (ngoài snapshot public) | Sau (ngoài snapshot public) |
+| Top | Trước (ngoài snapshot public) | Sau (ngoài snapshot public) |
+| VIP | Trước (ngoài snapshot public) | Sau (ngoài snapshot public) |
+| Khán đài sau | Trước (ngoài snapshot public) | Sau (ngoài snapshot public) |
 
-[Cận cảnh ghế](../assets/blender/realistic-arena-v2/renders/03-chair-detail.png) · [Cận cảnh sân khấu](../assets/blender/realistic-arena-v2/renders/04-stage-detail.png) · [Premium](../assets/blender/realistic-arena-v2/renders/06-premium.png) · [Khán đài trái](../assets/blender/realistic-arena-v2/renders/07-left.png) · [Nhìn lên mái](../assets/blender/realistic-arena-v2/renders/09-roof.png) · [Ghế mép A](../assets/blender/realistic-arena-v2/renders/10-rear-edge-a.png) · [Ghế mép D](../assets/blender/realistic-arena-v2/renders/11-rear-edge-d.png)
+Cận cảnh ghế (ngoài snapshot public) · Cận cảnh sân khấu (ngoài snapshot public) · Premium (ngoài snapshot public) · Khán đài trái (ngoài snapshot public) · Nhìn lên mái (ngoài snapshot public) · Ghế mép A (ngoài snapshot public) · Ghế mép D (ngoài snapshot public)
 
 ## Kiểm thử hình học
 

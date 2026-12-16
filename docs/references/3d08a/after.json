@@ -1,0 +1,885 @@
+{
+  "desktop": {
+    "width": 1440,
+    "height": 920,
+    "mobile": false,
+    "readyAt": 4889.10000000149,
+    "assets": {
+      "requests": 15,
+      "distinct": 15,
+      "lastResponseMs": 9251.70000000298,
+      "bytes": 17089188
+    },
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "gpuTimer": true,
+    "results": {
+      "overview": {
+        "renders": 127,
+        "fps": 60.01714775654446,
+        "frameMs": {
+          "mean": 16.661904761892934,
+          "p95": 17.5
+        },
+        "cpuSubmitMs": {
+          "mean": 2.3480314958517945,
+          "p95": 4.100000001490116
+        },
+        "gpuMs": {
+          "mean": 13.5317629375,
+          "p95": 26.48556
+        },
+        "calls": 131,
+        "triangles": 1681568,
+        "resources": {
+          "geometries": 66,
+          "textures": 142,
+          "materials": 63,
+          "programs": 8,
+          "jsHeap": 67426667
+        },
+        "pose": [
+          70.04680735909443,
+          97.35318988891095,
+          87.85531770462693
+        ],
+        "direction": [
+          -0.4711564428057277,
+          -0.6548275984757574,
+          -0.5909419791122688
+        ],
+        "react": {}
+      },
+      "orbit": {
+        "renders": 127,
+        "fps": 60.08583690987125,
+        "frameMs": {
+          "mean": 16.642857142857142,
+          "p95": 17.099999994039536
+        },
+        "cpuSubmitMs": {
+          "mean": 2.704724409624817,
+          "p95": 4.100000001490116
+        },
+        "gpuMs": {
+          "mean": 12.6616155,
+          "p95": 16.476767
+        },
+        "calls": 131,
+        "triangles": 1681568,
+        "resources": {
+          "geometries": 66,
+          "textures": 142,
+          "materials": 63,
+          "programs": 8,
+          "jsHeap": 70770591
+        },
+        "pose": [
+          -111.22283460993879,
+          97.35318988891095,
+          15.955974790442072
+        ],
+        "direction": [
+          0.7481191090543661,
+          -0.6548275984757574,
+          -0.10732481046884546
+        ],
+        "react": {
+          "AdaptiveGraphics": 1,
+          "OverviewControls": 1,
+          "SeatPicker": 1,
+          "VisibilityEvaluator": 1,
+          "SeatHighlight": 1,
+          "SeatStatusMarks": 1,
+          "ApprovedLighting": 1,
+          "ApprovedSeats": 1
+        }
+      },
+      "section": {
+        "renders": 33,
+        "fps": 28.464685999045763,
+        "frameMs": {
+          "mean": 35.1312499998603,
+          "p95": 74.30000000447035
+        },
+        "cpuSubmitMs": {
+          "mean": 3.7606060601996654,
+          "p95": 2.5999999940395355
+        },
+        "gpuMs": {
+          "mean": 13.274196499999999,
+          "p95": 15.403521
+        },
+        "calls": 84,
+        "triangles": 1594896,
+        "transitionMs": 1110,
+        "resources": {
+          "geometries": 76,
+          "textures": 159,
+          "materials": 69,
+          "programs": 10,
+          "jsHeap": 50751738
+        },
+        "pose": [
+          0.48205526941208987,
+          13.15227177493341,
+          1.875952015525197
+        ],
+        "direction": [
+          -0.47115644280572805,
+          -0.6548275984757573,
+          -0.5909419791122689
+        ],
+        "react": {
+          "Brand": 4,
+          "Link": 24,
+          "IconButton": 24,
+          "Button": 56,
+          "BookingPage": 4,
+          "Stepper": 4,
+          "ViewportBoundary": 4,
+          "Canvas": 4,
+          "h": 4,
+          "CanvasImpl": 4,
+          "ViewportError": 4,
+          "Badge": 4,
+          "GraphicsControl": 4,
+          "Select": 4,
+          "Card": 13,
+          "PriceDisplay": 4,
+          "ArenaScene": 3,
+          "AdaptiveGraphics": 4,
+          "OverviewControls": 4,
+          "SeatPicker": 4,
+          "VisibilityEvaluator": 4,
+          "SeatHighlight": 4,
+          "SeatStatusMarks": 4,
+          "ApprovedLighting": 4,
+          "ApprovedSeats": 4,
+          "BlockOutline": 1
+        }
+      },
+      "select": {
+        "renders": 4,
+        "fps": 1.628399283500364,
+        "frameMs": {
+          "mean": 614.1000000014901,
+          "p95": 1615.2000000029802
+        },
+        "cpuSubmitMs": {
+          "mean": 402.3999999985099,
+          "p95": 1601.7000000029802
+        },
+        "gpuMs": {
+          "mean": 15.025939,
+          "p95": 15.025939
+        },
+        "calls": 83,
+        "triangles": 1384372,
+        "resources": {
+          "geometries": 84,
+          "textures": 188,
+          "materials": 81,
+          "programs": 14,
+          "jsHeap": 55323388
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {
+          "Brand": 6,
+          "Link": 36,
+          "IconButton": 24,
+          "Button": 75,
+          "BookingPage": 6,
+          "Stepper": 6,
+          "ViewportBoundary": 6,
+          "Canvas": 6,
+          "h": 6,
+          "CanvasImpl": 6,
+          "ViewportError": 6,
+          "Badge": 6,
+          "GraphicsControl": 6,
+          "Select": 3,
+          "Card": 24,
+          "PriceDisplay": 6,
+          "ArenaScene": 4,
+          "AdaptiveGraphics": 4,
+          "OverviewControls": 4,
+          "SeatPicker": 4,
+          "VisibilityEvaluator": 4,
+          "SeatHighlight": 4,
+          "SeatStatusMarks": 2,
+          "ApprovedLighting": 4,
+          "ApprovedSeats": 4,
+          "BlockOutline": 2
+        }
+      },
+      "idle": {
+        "renders": 0,
+        "fps": null,
+        "frameMs": null,
+        "cpuSubmitMs": null,
+        "gpuMs": null,
+        "resources": {
+          "geometries": 84,
+          "textures": 188,
+          "materials": 81,
+          "programs": 14,
+          "jsHeap": 57225887
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {}
+      },
+      "seated": {
+        "renders": 114,
+        "fps": 54.20704211835327,
+        "frameMs": {
+          "mean": 18.447787610632655,
+          "p95": 21
+        },
+        "cpuSubmitMs": {
+          "mean": 3.3885964913326396,
+          "p95": 4.800000004470348
+        },
+        "gpuMs": {
+          "mean": 18.563687214285714,
+          "p95": 28.392969
+        },
+        "calls": 83,
+        "triangles": 1384372,
+        "resources": {
+          "geometries": 84,
+          "textures": 188,
+          "materials": 81,
+          "programs": 14,
+          "jsHeap": 59305527
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {}
+      },
+      "look": {
+        "renders": 98,
+        "fps": 45.782791334405374,
+        "frameMs": {
+          "mean": 21.842268041191026,
+          "p95": 33.80000000447035
+        },
+        "cpuSubmitMs": {
+          "mean": 2.9948979591836733,
+          "p95": 5.399999998509884
+        },
+        "gpuMs": {
+          "mean": 20.948318333333333,
+          "p95": 33.362449
+        },
+        "calls": 82,
+        "triangles": 1377872,
+        "resources": {
+          "geometries": 84,
+          "textures": 188,
+          "materials": 81,
+          "programs": 14,
+          "jsHeap": 49909654
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.7495253480327104,
+          0.08825716261533731,
+          -0.6560658700950188
+        ],
+        "react": {}
+      },
+      "switch": {
+        "renders": 9,
+        "fps": 3.530605940235207,
+        "frameMs": {
+          "mean": 283.23750000074506,
+          "p95": 364.79999999701977
+        },
+        "cpuSubmitMs": {
+          "mean": 7.344444444610013,
+          "p95": 13.700000002980232
+        },
+        "gpuMs": {
+          "mean": 20.473751,
+          "p95": 22.45666
+        },
+        "calls": 83,
+        "triangles": 1384372,
+        "resources": {
+          "geometries": 88,
+          "textures": 200,
+          "materials": 81,
+          "programs": 14,
+          "jsHeap": 57875572
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {
+          "Brand": 13,
+          "Link": 78,
+          "IconButton": 26,
+          "Button": 143,
+          "BookingPage": 13,
+          "Stepper": 13,
+          "ViewportBoundary": 13,
+          "Canvas": 13,
+          "h": 13,
+          "CanvasImpl": 13,
+          "ViewportError": 13,
+          "Badge": 13,
+          "GraphicsControl": 13,
+          "Card": 52,
+          "PriceDisplay": 13,
+          "ArenaScene": 8,
+          "AdaptiveGraphics": 8,
+          "OverviewControls": 8,
+          "SeatPicker": 8,
+          "VisibilityEvaluator": 8,
+          "SeatHighlight": 8,
+          "ApprovedLighting": 8,
+          "ApprovedSeats": 8
+        }
+      },
+      "repeat": {
+        "renders": 7,
+        "fps": 3.0144694533784624,
+        "frameMs": {
+          "mean": 331.733333333085,
+          "p95": 377.3999999985099
+        },
+        "cpuSubmitMs": {
+          "mean": 4.899999997445515,
+          "p95": 8.5
+        },
+        "gpuMs": {
+          "mean": 37.829515,
+          "p95": 37.829515
+        },
+        "calls": 83,
+        "triangles": 1384372,
+        "resources": {
+          "geometries": 88,
+          "textures": 200,
+          "materials": 81,
+          "programs": 14,
+          "jsHeap": 51077266
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {
+          "Brand": 13,
+          "Link": 78,
+          "IconButton": 26,
+          "Button": 143,
+          "BookingPage": 13,
+          "Stepper": 13,
+          "ViewportBoundary": 13,
+          "Canvas": 13,
+          "h": 13,
+          "CanvasImpl": 13,
+          "ViewportError": 13,
+          "Badge": 13,
+          "GraphicsControl": 13,
+          "Card": 52,
+          "PriceDisplay": 13,
+          "ArenaScene": 8,
+          "AdaptiveGraphics": 8,
+          "OverviewControls": 8,
+          "SeatPicker": 8,
+          "VisibilityEvaluator": 8,
+          "SeatHighlight": 8,
+          "ApprovedLighting": 8,
+          "ApprovedSeats": 8
+        }
+      }
+    }
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "mobile": true,
+    "readyAt": 2516,
+    "assets": {
+      "requests": 15,
+      "distinct": 15,
+      "lastResponseMs": 6884.20000000298,
+      "bytes": 17089188
+    },
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "gpuTimer": true,
+    "results": {
+      "overview": {
+        "renders": 127,
+        "fps": 60.03144504247091,
+        "frameMs": {
+          "mean": 16.657936507983813,
+          "p95": 16.80000000447035
+        },
+        "cpuSubmitMs": {
+          "mean": 2.308661417170303,
+          "p95": 4.399999998509884
+        },
+        "gpuMs": {
+          "mean": 12.408632124999999,
+          "p95": 22.645408
+        },
+        "calls": 131,
+        "triangles": 1681568,
+        "resources": {
+          "geometries": 66,
+          "textures": 146,
+          "materials": 63,
+          "programs": 8,
+          "jsHeap": 56811385
+        },
+        "pose": [
+          98.59999815675822,
+          137.03728557379955,
+          123.66779429830693
+        ],
+        "direction": [
+          -0.4711564428057278,
+          -0.6548275984757574,
+          -0.5909419791122688
+        ],
+        "react": {}
+      },
+      "orbit": {
+        "renders": 127,
+        "fps": 60.02858504049548,
+        "frameMs": {
+          "mean": 16.658730158730158,
+          "p95": 16.899999998509884
+        },
+        "cpuSubmitMs": {
+          "mean": 2.3425196852153682,
+          "p95": 4.199999995529652
+        },
+        "gpuMs": {
+          "mean": 11.812197125,
+          "p95": 12.643616
+        },
+        "calls": 131,
+        "triangles": 1681568,
+        "resources": {
+          "geometries": 66,
+          "textures": 146,
+          "materials": 63,
+          "programs": 8,
+          "jsHeap": 59157099
+        },
+        "pose": [
+          -121.47713988954816,
+          137.03728557379955,
+          101.28665986879139
+        ],
+        "direction": [
+          0.5804740180783697,
+          -0.6548275984757574,
+          -0.48399455638511557
+        ],
+        "react": {
+          "AdaptiveGraphics": 1,
+          "OverviewControls": 1,
+          "SeatPicker": 1,
+          "VisibilityEvaluator": 1,
+          "SeatHighlight": 1,
+          "SeatStatusMarks": 1,
+          "ApprovedLighting": 1,
+          "ApprovedSeats": 1
+        }
+      },
+      "section": {
+        "renders": 34,
+        "fps": 27.873975842589353,
+        "frameMs": {
+          "mean": 35.87575757571242,
+          "p95": 50.19999999552965
+        },
+        "cpuSubmitMs": {
+          "mean": 4.167647059130318,
+          "p95": 4.600000001490116
+        },
+        "gpuMs": {
+          "mean": 10.708773,
+          "p95": 13.195613
+        },
+        "calls": 70,
+        "triangles": 813392,
+        "transitionMs": 1112,
+        "resources": {
+          "geometries": 70,
+          "textures": 146,
+          "materials": 63,
+          "programs": 10,
+          "jsHeap": 87637265
+        },
+        "pose": [
+          3.5808722409589624,
+          17.459102142168053,
+          5.762603810346704
+        ],
+        "direction": [
+          -0.4711564428057279,
+          -0.6548275984757574,
+          -0.5909419791122689
+        ],
+        "react": {
+          "Brand": 4,
+          "Link": 24,
+          "IconButton": 24,
+          "Button": 56,
+          "BookingPage": 4,
+          "Stepper": 4,
+          "ViewportBoundary": 4,
+          "Canvas": 4,
+          "h": 4,
+          "CanvasImpl": 4,
+          "ViewportError": 4,
+          "Badge": 4,
+          "GraphicsControl": 4,
+          "Select": 4,
+          "Card": 13,
+          "PriceDisplay": 4,
+          "ArenaScene": 4,
+          "AdaptiveGraphics": 5,
+          "OverviewControls": 5,
+          "SeatPicker": 5,
+          "VisibilityEvaluator": 5,
+          "SeatHighlight": 5,
+          "SeatStatusMarks": 5,
+          "ApprovedLighting": 5,
+          "ApprovedSeats": 5,
+          "BlockOutline": 1
+        }
+      },
+      "select": {
+        "renders": 4,
+        "fps": 4.1135335252730165,
+        "frameMs": {
+          "mean": 243.10000000149012,
+          "p95": 550.5
+        },
+        "cpuSubmitMs": {
+          "mean": 138.84999999962747,
+          "p95": 541.8999999985099
+        },
+        "gpuMs": {
+          "mean": 7.262637,
+          "p95": 7.262637
+        },
+        "calls": 74,
+        "triangles": 681872,
+        "transitionMs": 1057,
+        "resources": {
+          "geometries": 78,
+          "textures": 173,
+          "materials": 75,
+          "programs": 13,
+          "jsHeap": 72305095
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {
+          "Brand": 7,
+          "Link": 42,
+          "IconButton": 26,
+          "Button": 86,
+          "BookingPage": 7,
+          "Stepper": 7,
+          "ViewportBoundary": 7,
+          "Canvas": 7,
+          "h": 7,
+          "CanvasImpl": 7,
+          "ViewportError": 7,
+          "Badge": 7,
+          "GraphicsControl": 7,
+          "Select": 3,
+          "Card": 28,
+          "PriceDisplay": 7,
+          "ArenaScene": 5,
+          "AdaptiveGraphics": 5,
+          "OverviewControls": 5,
+          "SeatPicker": 5,
+          "VisibilityEvaluator": 5,
+          "SeatHighlight": 5,
+          "SeatStatusMarks": 2,
+          "ApprovedLighting": 5,
+          "ApprovedSeats": 5,
+          "BlockOutline": 2
+        }
+      },
+      "idle": {
+        "renders": 0,
+        "fps": null,
+        "frameMs": null,
+        "cpuSubmitMs": null,
+        "gpuMs": null,
+        "resources": {
+          "geometries": 78,
+          "textures": 173,
+          "materials": 75,
+          "programs": 13,
+          "jsHeap": 72396383
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {}
+      },
+      "seated": {
+        "renders": 126,
+        "fps": 60.044192525569976,
+        "frameMs": {
+          "mean": 16.654400000035764,
+          "p95": 16.899999998509884
+        },
+        "cpuSubmitMs": {
+          "mean": 3.642063492051666,
+          "p95": 5
+        },
+        "gpuMs": {
+          "mean": 9.171973125000001,
+          "p95": 10.771956
+        },
+        "calls": 74,
+        "triangles": 681872,
+        "resources": {
+          "geometries": 78,
+          "textures": 173,
+          "materials": 75,
+          "programs": 13,
+          "jsHeap": 73746495
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {}
+      },
+      "look": {
+        "renders": 127,
+        "fps": 60.022865853786364,
+        "frameMs": {
+          "mean": 16.66031746028198,
+          "p95": 17
+        },
+        "cpuSubmitMs": {
+          "mean": 2.460629920966513,
+          "p95": 3.8000000044703484
+        },
+        "gpuMs": {
+          "mean": 10.348780875000001,
+          "p95": 14.88194
+        },
+        "calls": 77,
+        "triangles": 769692,
+        "resources": {
+          "geometries": 78,
+          "textures": 173,
+          "materials": 75,
+          "programs": 13,
+          "jsHeap": 48847363
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.7418588739742008,
+          0.08825716261533734,
+          -0.6647225619405595
+        ],
+        "react": {}
+      },
+      "switch": {
+        "renders": 9,
+        "fps": 3.4958923265186197,
+        "frameMs": {
+          "mean": 286.04999999981374,
+          "p95": 380.19999999552965
+        },
+        "cpuSubmitMs": {
+          "mean": 3.5111111121045218,
+          "p95": 4.899999998509884
+        },
+        "gpuMs": {
+          "mean": 43.8586155,
+          "p95": 80.317178
+        },
+        "calls": 74,
+        "triangles": 681872,
+        "resources": {
+          "geometries": 78,
+          "textures": 173,
+          "materials": 75,
+          "programs": 13,
+          "jsHeap": 50766317
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {
+          "Brand": 13,
+          "Link": 78,
+          "IconButton": 26,
+          "Button": 143,
+          "BookingPage": 13,
+          "Stepper": 13,
+          "ViewportBoundary": 13,
+          "Canvas": 13,
+          "h": 13,
+          "CanvasImpl": 13,
+          "ViewportError": 13,
+          "Badge": 13,
+          "GraphicsControl": 13,
+          "Card": 52,
+          "PriceDisplay": 13,
+          "ArenaScene": 8,
+          "AdaptiveGraphics": 8,
+          "OverviewControls": 8,
+          "SeatPicker": 8,
+          "VisibilityEvaluator": 8,
+          "SeatHighlight": 8,
+          "ApprovedLighting": 8,
+          "ApprovedSeats": 8
+        }
+      },
+      "repeat": {
+        "renders": 7,
+        "fps": 3.089598352214212,
+        "frameMs": {
+          "mean": 323.6666666666667,
+          "p95": 354
+        },
+        "cpuSubmitMs": {
+          "mean": 2.4857142865657806,
+          "p95": 4
+        },
+        "gpuMs": {
+          "mean": 19.910336,
+          "p95": 19.910336
+        },
+        "calls": 74,
+        "triangles": 681872,
+        "resources": {
+          "geometries": 78,
+          "textures": 173,
+          "materials": 75,
+          "programs": 13,
+          "jsHeap": 49434728
+        },
+        "pose": [
+          -13.79,
+          1.2,
+          -13.36
+        ],
+        "direction": [
+          0.6954664414088579,
+          0.08825716261533734,
+          -0.7131178739319255
+        ],
+        "react": {
+          "Brand": 13,
+          "Link": 78,
+          "IconButton": 26,
+          "Button": 143,
+          "BookingPage": 13,
+          "Stepper": 13,
+          "ViewportBoundary": 13,
+          "Canvas": 13,
+          "h": 13,
+          "CanvasImpl": 13,
+          "ViewportError": 13,
+          "Badge": 13,
+          "GraphicsControl": 13,
+          "Card": 52,
+          "PriceDisplay": 13,
+          "ArenaScene": 8,
+          "AdaptiveGraphics": 8,
+          "OverviewControls": 8,
+          "SeatPicker": 8,
+          "VisibilityEvaluator": 8,
+          "SeatHighlight": 8,
+          "ApprovedLighting": 8,
+          "ApprovedSeats": 8
+        }
+      }
+    }
+  }
+}

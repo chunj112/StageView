@@ -1,0 +1,1211 @@
+{
+  "blenderVersion": "5.3.1",
+  "sourceSha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5",
+  "reimportedAssets": {
+    "arena": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 12,
+      "reimportedTriangles": 40882,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Acoustic panels · absorptive charcoal",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Brushed metal · satin aluminum",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Concrete · ash precast",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | LED casing · dark powder coat",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Rubber · safety and deck seams",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | acoustic 0.92",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | brushed 0.4",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.54",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.56",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | concrete 0.8",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | rubber 0.88",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | acoustic",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | brushed",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | concrete",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | rubber",
+          128,
+          128
+        ]
+      ]
+    },
+    "floor": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 1,
+      "reimportedTriangles": 812,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Rubber flooring · graphite arena",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | rubber 0.72",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | rubber.001",
+          128,
+          128
+        ]
+      ]
+    },
+    "grandstands": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 3,
+      "reimportedTriangles": 60480,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · satin aluminum.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Concrete · abrasive stair nosing",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Concrete · ash precast.001",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | brushed 0.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | concrete 0.001",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | rubber 0.84",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.001",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | concrete.001",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | rubber.002",
+          128,
+          128
+        ]
+      ]
+    },
+    "railings": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 1,
+      "reimportedTriangles": 24624,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · satin aluminum.002",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.002",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.002",
+          128,
+          128
+        ]
+      ]
+    },
+    "stage": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 14,
+      "reimportedTriangles": 26778,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Acoustic panels · absorptive charcoal.001",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Brushed metal · anodized hinge",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Brushed metal · satin aluminum.003",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Concrete · ash precast.002",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | LED casing · dark powder coat.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Rubber · safety and deck seams.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker casing · textured graphite",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker grille · microperforated steel",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Stage floor · dark phenolic sheets",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | acoustic 0.001",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | brushed 0.003",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.44",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.002",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.67",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | concrete 0.002",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | deck 0.65",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | grille 0.66",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | rubber 0.001",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | acoustic.001",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | brushed.003",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.001",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | concrete.002",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | deck",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | grille",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | rubber.003",
+          128,
+          128
+        ],
+        [
+          "StageView · original terrain signal",
+          512,
+          256
+        ]
+      ]
+    },
+    "roof": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 8,
+      "reimportedTriangles": 67832,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Acoustic panels · absorptive charcoal.002",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Brushed metal · satin aluminum.004",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Ceiling · sealed acoustic cassette",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | LED casing · dark powder coat.002",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.002",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker grille · microperforated steel.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | acoustic 0.002",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | acoustic 0.89",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | brushed 0.005",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.003",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.004",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | grille 0.001",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | acoustic.002",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | brushed.004",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.002",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | grille.001",
+          128,
+          128
+        ]
+      ]
+    },
+    "audio": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 5,
+      "reimportedTriangles": 19816,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Acoustic panels · absorptive charcoal.003",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Brushed metal · satin aluminum.005",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.003",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker casing · textured graphite.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker grille · microperforated steel.002",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | acoustic 0.003",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | brushed 0.006",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.005",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.006",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | grille 0.002",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | acoustic.003",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | brushed.005",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.003",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | grille.002",
+          128,
+          128
+        ]
+      ]
+    },
+    "truss": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 2,
+      "reimportedTriangles": 15284,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · satin aluminum.006",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.004",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.007",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.007",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.006",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.004",
+          128,
+          128
+        ]
+      ]
+    },
+    "lighting-equipment": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 6,
+      "reimportedTriangles": 16080,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | LED casing · dark powder coat.003",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.005",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker casing · textured graphite.002",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.008",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.009",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.010",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.005",
+          128,
+          128
+        ]
+      ]
+    },
+    "foh": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 9,
+      "reimportedTriangles": 15212,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Acoustic panels · absorptive charcoal.004",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Brushed metal · satin aluminum.007",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | LED casing · dark powder coat.004",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.006",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker casing · textured graphite.003",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Speaker grille · microperforated steel.003",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | acoustic 0.004",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | brushed 0.008",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.011",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.012",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.013",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | grille 0.003",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | acoustic.004",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | brushed.007",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.006",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | grille.003",
+          128,
+          128
+        ]
+      ]
+    },
+    "interior": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 4,
+      "reimportedTriangles": 27624,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Concrete · ash precast.003",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.007",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Wall acoustic liner · graphite",
+          256,
+          256
+        ],
+        [
+          "SV04 base color | Wall paint · neutral mineral gray",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | acoustic 0.93",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | coated 0.014",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | concrete 0.003",
+          256,
+          256
+        ],
+        [
+          "SV04 roughness | concrete 0.83",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | acoustic.005",
+          256,
+          256
+        ],
+        [
+          "SV04 tangent normal | coated.007",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | concrete.003",
+          256,
+          256
+        ]
+      ]
+    },
+    "seat-floor": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 6,
+      "reimportedTriangles": 6016,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · anodized hinge.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.008",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Rubber · chair glides",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat plastic · charcoal",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat upholstery · charcoal welt",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat upholstery · slate navy",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.009",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.015",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | plastic 0.49",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | rubber 0.89",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | woven 0.82",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | woven 0.83",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.008",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.008",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | plastic",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | rubber.004",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | woven",
+          128,
+          128
+        ]
+      ]
+    },
+    "seat-grandstand": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 4,
+      "reimportedTriangles": 4144,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · anodized hinge.002",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.009",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat plastic · muted navy",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat upholstery · stand insert",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.010",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.016",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | plastic 0.48",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | woven 0.79",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.009",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.009",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | plastic.001",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | woven.001",
+          128,
+          128
+        ]
+      ]
+    },
+    "seat-floor-overview": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 6,
+      "reimportedTriangles": 1442,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · anodized hinge.003",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.010",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Rubber · chair glides.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat plastic · charcoal.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat upholstery · charcoal welt.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat upholstery · slate navy.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.011",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.017",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | plastic 0.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | rubber 0.002",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | woven 0.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | woven 0.002",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.010",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.010",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | plastic.002",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | rubber.005",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | woven.002",
+          128,
+          128
+        ]
+      ]
+    },
+    "seat-grandstand-overview": {
+      "boundsErrorM": 0.0,
+      "reimportedMeshes": 4,
+      "reimportedTriangles": 994,
+      "decodedImageDimensions": [
+        [
+          "SV04 base color | Brushed metal · anodized hinge.004",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Painted steel · satin graphite.011",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat plastic · muted navy.001",
+          128,
+          128
+        ],
+        [
+          "SV04 base color | Seat upholstery · stand insert.001",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | brushed 0.012",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | coated 0.018",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | plastic 0.002",
+          128,
+          128
+        ],
+        [
+          "SV04 roughness | woven 0.003",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | brushed.011",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | coated.011",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | plastic.003",
+          128,
+          128
+        ],
+        [
+          "SV04 tangent normal | woven.003",
+          128,
+          128
+        ]
+      ]
+    }
+  },
+  "assetCount": 15,
+  "seatCount": 1200,
+  "sectionCount": 5,
+  "blockCount": 17,
+  "cameraCount": 28,
+  "maxCameraOrientationVectorError": 1.802055034406159e-07,
+  "lodChecks": {
+    "floor": {
+      "boundsDeltaM": 0.0007135272026062012,
+      "lod0Triangles": 6016,
+      "lod2Triangles": 1442
+    },
+    "grandstand": {
+      "boundsDeltaM": 0.0016613006591796875,
+      "lod0Triangles": 4144,
+      "lod2Triangles": 994
+    }
+  },
+  "markerCount": 18,
+  "maxMarkerErrorM": 0.0,
+  "sightlines": {
+    "01 | Booking Overview": {
+      "stage_center": {
+        "clear": 1198,
+        "obstructed": {
+          "rear-grandstand-A-1-1": {
+            "by": "left-grandstand-D-2-10",
+            "pointBlender": [
+              -19.58390998840332,
+              -17.511211395263672,
+              1.7666525840759277
+            ]
+          },
+          "rear-grandstand-D-1-10": {
+            "by": "right-grandstand-A-2-1",
+            "pointBlender": [
+              19.58392333984375,
+              -17.511240005493164,
+              1.7666518688201904
+            ]
+          }
+        },
+        "maxHitDeltaRelativeToRounded3d05Meters": 6.669075247247598e-05
+      },
+      "led_center": {
+        "clear": 1198,
+        "obstructed": {
+          "rear-grandstand-A-1-1": {
+            "by": "left-grandstand-D-2-10",
+            "pointBlender": [
+              -19.631803512573242,
+              -17.488554000854492,
+              1.8207008838653564
+            ]
+          },
+          "rear-grandstand-D-1-10": {
+            "by": "right-grandstand-A-2-1",
+            "pointBlender": [
+              19.631816864013672,
+              -17.488588333129883,
+              1.8206982612609863
+            ]
+          }
+        },
+        "maxHitDeltaRelativeToRounded3d05Meters": 4.5942616817005955e-05
+      }
+    },
+    "02 | Concert Interior": {
+      "stage_center": {
+        "clear": 1198,
+        "obstructed": {
+          "rear-grandstand-A-1-1": {
+            "by": "left-grandstand-D-2-10",
+            "pointBlender": [
+              -19.58390998840332,
+              -17.511211395263672,
+              1.7666525840759277
+            ]
+          },
+          "rear-grandstand-D-1-10": {
+            "by": "right-grandstand-A-2-1",
+            "pointBlender": [
+              19.58392333984375,
+              -17.511240005493164,
+              1.7666518688201904
+            ]
+          }
+        },
+        "maxHitDeltaRelativeToRounded3d05Meters": 6.669075247247598e-05
+      },
+      "led_center": {
+        "clear": 1198,
+        "obstructed": {
+          "rear-grandstand-A-1-1": {
+            "by": "left-grandstand-D-2-10",
+            "pointBlender": [
+              -19.631803512573242,
+              -17.488554000854492,
+              1.8207008838653564
+            ]
+          },
+          "rear-grandstand-D-1-10": {
+            "by": "right-grandstand-A-2-1",
+            "pointBlender": [
+              19.631816864013672,
+              -17.488588333129883,
+              1.8206982612609863
+            ]
+          }
+        },
+        "maxHitDeltaRelativeToRounded3d05Meters": 4.5942616817005955e-05
+      }
+    },
+    "03 | Booking Overview LOD2": {
+      "stage_center": {
+        "clear": 1198,
+        "obstructed": {
+          "rear-grandstand-A-1-1": {
+            "by": "left-grandstand-D-2-10",
+            "pointBlender": [
+              -19.584028244018555,
+              -17.51148223876953,
+              1.7666454315185547
+            ]
+          },
+          "rear-grandstand-D-1-10": {
+            "by": "right-grandstand-A-2-1",
+            "pointBlender": [
+              19.584028244018555,
+              -17.51148223876953,
+              1.7666454315185547
+            ]
+          }
+        },
+        "maxHitDeltaRelativeToRounded3d05Meters": 0.00031463963574866283
+      },
+      "led_center": {
+        "clear": 1198,
+        "obstructed": {
+          "rear-grandstand-A-1-1": {
+            "by": "left-grandstand-D-2-10",
+            "pointBlender": [
+              -19.631855010986328,
+              -17.488685607910156,
+              1.820690631866455
+            ]
+          },
+          "rear-grandstand-D-1-10": {
+            "by": "right-grandstand-A-2-1",
+            "pointBlender": [
+              19.631855010986328,
+              -17.488685607910156,
+              1.820690631866455
+            ]
+          }
+        },
+        "maxHitDeltaRelativeToRounded3d05Meters": 0.00010254334305747217
+      }
+    }
+  }
+}

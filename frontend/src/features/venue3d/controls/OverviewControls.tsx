@@ -1,5 +1,5 @@
 import { OrbitControls } from '@react-three/drei';
-import { useThree } from '@react-three/fiber';
+import { useFrame, useThree } from '@react-three/fiber';
 import {
   useLayoutEffect,
   useRef,
@@ -25,6 +25,7 @@ import { frameArena } from '../camera/frameArena';
 import { seatedFov } from '../camera/seatedPose';
 import { seatById, sectionById } from '../seating/demoInventory';
 import { connectSeatedLook } from './SeatedLookController';
+import type { ApprovedLayout } from '../assets/approvedLayout';
 
 const touchControls = { ONE: TOUCH.ROTATE, TWO: TOUCH.DOLLY_PAN };
 type MapPose = { view: MapMode; position: Vector3; target: Vector3 };
@@ -46,16 +47,20 @@ const clearanceHeight =
 export function OverviewControls({
   arena,
   cover,
+  layout,
 }: {
   arena: RefObject<Group | null>;
   cover: RefObject<HTMLDivElement | null>;
+  layout?: RefObject<ApprovedLayout | undefined>;
 }) {
   const controls = useRef<ElementRef<typeof OrbitControls>>(null);
+  const lookRef = useRef<ReturnType<typeof connectSeatedLook> | null>(null);
   const bounds = useRef(new Box3());
   const manuallyMoved = useRef(false);
   const get = useThree((state) => state.get);
   const invalidate = useThree((state) => state.invalidate);
   const options = overviewCamera;
+  useFrame((_, delta) => lookRef.current?.update(delta));
 
   useLayoutEffect(() => {
     const orbitElement = controls.current;
@@ -74,6 +79,7 @@ export function OverviewControls({
     bounds.current.setFromObject(arena.current);
     const state = useCameraState.getState;
     const look = connectSeatedLook(gl.domElement, camera, invalidate);
+    lookRef.current = look;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     const overview: MapMode = { mode: 'OVERVIEW' };
     let stableMap: MapPose;
@@ -83,14 +89,21 @@ export function OverviewControls({
 
     function fitted(view: MapMode, top = false): MapPose {
       const { width, height } = get().size;
-      const box =
+      const approved = layout?.current;
+      const physical = view.mode === 'SECTION' && (
+        view.blockId ? approved?.blocks.find(block => block.id === view.blockId)?.bounds
+          : approved?.sections.find(section => section.id === view.sectionId)?.bounds
+      );
+      const box = physical
+        ? new Box3(new Vector3(...physical.min), new Vector3(...physical.max))
+        :
         view.mode === 'SECTION'
           ? (sectionBounds.get(view.sectionId) ?? bounds.current)
           : bounds.current;
-      const direction = top ? options.topDirection : options.direction;
+      const direction = top ? options.topDirection : approved?.cameras.DEFAULT_OVERVIEW.position ?? options.direction;
       return {
         view,
-        ...frameArena(box, width / Math.max(1, height), direction),
+        ...frameArena(box, width / Math.max(1, height), direction, Boolean(physical)),
       };
     }
 
@@ -157,6 +170,7 @@ export function OverviewControls({
       }
       if (view.mode !== 'SEAT_VIEW' && !moving) stableMap = capture(view);
       animation?.kill();
+      look.cancel();
       orbit.enabled = false;
       state().commit(view, true);
 
@@ -165,7 +179,8 @@ export function OverviewControls({
         savedMap ??= stableMap;
         const apply = () => {
           setFov(seatedFov);
-          camera.position.set(...seat.eyePosition);
+          const approvedSeat = layout?.current?.seats.find((row) => row.id === seat.id);
+          camera.position.set(...(approvedSeat?.eyePosition ?? seat.eyePosition));
           look.aim();
           state().commit({ mode: 'SEAT_VIEW', seatId: seat.id }, true);
         };
@@ -241,10 +256,11 @@ export function OverviewControls({
       unlisten();
       unresize();
       look.dispose();
+      lookRef.current = null;
       animation?.kill();
       curtain.style.opacity = '0';
     };
-  }, [arena, cover, get, invalidate, options]);
+  }, [arena, cover, get, invalidate, options, layout]);
 
   function boundPan() {
     const orbit = controls.current;
@@ -253,11 +269,11 @@ export function OverviewControls({
     const { x, y, z } = orbit.target;
     orbit.target.set(
       MathUtils.clamp(x, box.min.x, box.max.x),
-      0,
+      MathUtils.clamp(y, 0, 5),
       MathUtils.clamp(z, box.min.z, box.max.z),
     );
     orbit.object.position.x += orbit.target.x - x;
-    orbit.object.position.y -= y;
+    orbit.object.position.y += orbit.target.y - y;
     orbit.object.position.z += orbit.target.z - z;
   }
 

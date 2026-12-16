@@ -1,0 +1,1907 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "3D.06-v1",
+  "layoutVersion": "stageview-arena-v1",
+  "coordinates": {
+    "units": "meters",
+    "up": "+Y",
+    "chairForward": "-Z",
+    "blenderToGltf": [
+      "x",
+      "z",
+      "-y"
+    ],
+    "yawAxis": "+Y",
+    "angles": "radians"
+  },
+  "sourceSha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5",
+  "layoutPath": "layout.stageview-arena-v1.json",
+  "lightingReferencePath": "lighting-reference.json",
+  "assets": [
+    {
+      "id": "arena",
+      "path": "arena.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -31.0,
+          -1.100000023841858,
+          -41.0
+        ],
+        "max": [
+          31.0,
+          14.229999542236328,
+          41.0
+        ]
+      },
+      "sourceObjects": 295,
+      "sourceDrawPrimitives": 295,
+      "sourceTriangles": 40986,
+      "degenerateTrianglesRemoved": 104,
+      "bytes": 2133804,
+      "sha256": "4bce51673ca948a06016b3ce551bdf0d08ecd3b4f649e1bd996be64c026f9b7b",
+      "nodeCount": 30,
+      "meshCount": 12,
+      "drawPrimitives": 12,
+      "triangles": 40882,
+      "materialCount": 12,
+      "materials": [
+        {
+          "name": "Acoustic panels · absorptive charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Backlit exit green",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Cement-gray underside slab",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Concrete · ash precast",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Exit panel · muted green",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "LED casing · dark powder coat",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Recessed amber aisle light",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Rubber · safety and deck seams",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Warm white wayfinding",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Wayfinding · warm off-white lettering",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        }
+      ],
+      "textureCount": 18,
+      "embeddedImageCount": 17,
+      "embeddedImageBytes": 655314,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "floor",
+      "path": "floor.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -30.149999618530273,
+          -0.25,
+          -40.150001525878906
+        ],
+        "max": [
+          30.149999618530273,
+          -0.004999999888241291,
+          40.150001525878906
+        ]
+      },
+      "sourceObjects": 1,
+      "sourceDrawPrimitives": 1,
+      "sourceTriangles": 812,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 92240,
+      "sha256": "ec75f6f9f546f34c0abcc8932411bebfa9dc2844f390223a99a9484bcf26aae6",
+      "nodeCount": 1,
+      "meshCount": 1,
+      "drawPrimitives": 1,
+      "triangles": 812,
+      "materialCount": 1,
+      "materials": [
+        {
+          "name": "Rubber flooring · graphite arena",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 3,
+      "embeddedImageCount": 3,
+      "embeddedImageBytes": 67372,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "grandstands",
+      "path": "grandstands.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -26.643999099731445,
+          0.0,
+          -23.23499870300293
+        ],
+        "max": [
+          26.643999099731445,
+          4.300000190734863,
+          27.743999481201172
+        ]
+      },
+      "sourceObjects": 560,
+      "sourceDrawPrimitives": 560,
+      "sourceTriangles": 60480,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 2379500,
+      "sha256": "d27bdc94e1cd8e8e5c3d624be3a738c9c1802453b7a03cbf71fbd85cd02e2472",
+      "nodeCount": 3,
+      "meshCount": 3,
+      "drawPrimitives": 3,
+      "triangles": 60480,
+      "materialCount": 3,
+      "materials": [
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Concrete · abrasive stair nosing",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Concrete · ash precast",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 9,
+      "embeddedImageCount": 9,
+      "embeddedImageBytes": 321491,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "railings",
+      "path": "railings.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -26.624000549316406,
+          0.0,
+          -23.145000457763672
+        ],
+        "max": [
+          26.624000549316406,
+          4.324000358581543,
+          27.724000930786133
+        ]
+      },
+      "sourceObjects": 228,
+      "sourceDrawPrimitives": 228,
+      "sourceTriangles": 24624,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 791292,
+      "sha256": "abeedc741d9c7de1c08def628e9332e51ef3a22645342ccfc9843bb00ce6ed03",
+      "nodeCount": 1,
+      "meshCount": 1,
+      "drawPrimitives": 1,
+      "triangles": 24624,
+      "materialCount": 1,
+      "materials": [
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 3,
+      "embeddedImageCount": 3,
+      "embeddedImageBytes": 57754,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "stage",
+      "path": "stage.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -18.544498443603516,
+          0.0,
+          -37.65999984741211
+        ],
+        "max": [
+          18.544498443603516,
+          9.859999656677246,
+          -12.949999809265137
+        ]
+      },
+      "sourceObjects": 282,
+      "sourceDrawPrimitives": 282,
+      "sourceTriangles": 26922,
+      "degenerateTrianglesRemoved": 144,
+      "bytes": 1980488,
+      "sha256": "0a7e189600c2a99c6ce8a531e9879cc85b52a3d27f107843670cde6046ee971b",
+      "nodeCount": 14,
+      "meshCount": 14,
+      "drawPrimitives": 14,
+      "triangles": 26778,
+      "materialCount": 14,
+      "materials": [
+        {
+          "name": "Acoustic panels · absorptive charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Brushed concourse trim",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Brushed metal · anodized hinge",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Concrete · ash precast",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "LED casing · dark powder coat",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "LED panels · original concert artwork",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "emissiveTexture"
+          ],
+          "extensions": [
+            "KHR_materials_emissive_strength"
+          ]
+        },
+        {
+          "name": "LED standby panel",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Rubber · safety and deck seams",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker casing · textured graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker grille · microperforated steel",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Stage floor · dark phenolic sheets",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Stage · safety gasket",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        }
+      ],
+      "textureCount": 32,
+      "embeddedImageCount": 28,
+      "embeddedImageBytes": 1105400,
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "roof",
+      "path": "roof.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "concert",
+      "bounds": {
+        "min": [
+          -30.200000762939453,
+          0.0,
+          -39.650001525878906
+        ],
+        "max": [
+          30.200000762939453,
+          18.16499900817871,
+          39.650001525878906
+        ]
+      },
+      "sourceObjects": 870,
+      "sourceDrawPrimitives": 870,
+      "sourceTriangles": 67832,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 2890728,
+      "sha256": "51c65b3fa73b7af3b722c195f42678ac5db843aff13b4c0d6c0a88a0c9800b88",
+      "nodeCount": 8,
+      "meshCount": 8,
+      "drawPrimitives": 8,
+      "triangles": 67832,
+      "materialCount": 8,
+      "materials": [
+        {
+          "name": "Acoustic panels · absorptive charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Ceiling · sealed acoustic cassette",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Cement-gray underside slab",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "LED casing · dark powder coat",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Neutral fixture diffuser",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker grille · microperforated steel",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 18,
+      "embeddedImageCount": 16,
+      "embeddedImageBytes": 587977,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "audio",
+      "path": "audio.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -12.809999465942383,
+          0.0,
+          -30.947477340698242
+        ],
+        "max": [
+          12.809999465942383,
+          10.851231575012207,
+          -23.52950096130371
+        ]
+      },
+      "sourceObjects": 230,
+      "sourceDrawPrimitives": 230,
+      "sourceTriangles": 20520,
+      "degenerateTrianglesRemoved": 704,
+      "bytes": 1207308,
+      "sha256": "81d69d0e84566d282a0829ec1f9068d8f1b3f96118c116296d88c3396c26aab5",
+      "nodeCount": 5,
+      "meshCount": 5,
+      "drawPrimitives": 5,
+      "triangles": 19816,
+      "materialCount": 5,
+      "materials": [
+        {
+          "name": "Acoustic panels · absorptive charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker casing · textured graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker grille · microperforated steel",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 15,
+      "embeddedImageCount": 14,
+      "embeddedImageBytes": 450931,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "truss",
+      "path": "truss.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -13.711461067199707,
+          0.0,
+          -31.735000610351562
+        ],
+        "max": [
+          13.699999809265137,
+          11.505000114440918,
+          -30.825000762939453
+        ]
+      },
+      "sourceObjects": 271,
+      "sourceDrawPrimitives": 271,
+      "sourceTriangles": 15284,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 748944,
+      "sha256": "d7e780d200c8d7ba8fc489149faa6f813151a3017f2ad43b490ae36dacdf40b8",
+      "nodeCount": 2,
+      "meshCount": 2,
+      "drawPrimitives": 2,
+      "triangles": 15284,
+      "materialCount": 2,
+      "materials": [
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 6,
+      "embeddedImageCount": 6,
+      "embeddedImageBytes": 125293,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "lighting-equipment",
+      "path": "lighting-equipment.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -10.510000228881836,
+          1.5464999675750732,
+          -32.26499938964844
+        ],
+        "max": [
+          10.510000228881836,
+          11.135000228881836,
+          -19.01500129699707
+        ]
+      },
+      "sourceObjects": 144,
+      "sourceDrawPrimitives": 144,
+      "sourceTriangles": 16240,
+      "degenerateTrianglesRemoved": 160,
+      "bytes": 636736,
+      "sha256": "f41ce0d1de8cef2976dc9ae234a13eb041457696f3059740fe68174053fe6cb3",
+      "nodeCount": 6,
+      "meshCount": 6,
+      "drawPrimitives": 6,
+      "triangles": 16080,
+      "materialCount": 6,
+      "materials": [
+        {
+          "name": "Fixture · warm footlight glass",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Glass · optical lens",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": [
+            "KHR_materials_clearcoat",
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ]
+        },
+        {
+          "name": "LED casing · dark powder coat",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Neutral fixture diffuser",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker casing · textured graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 9,
+      "embeddedImageCount": 7,
+      "embeddedImageBytes": 143323,
+      "extensionsUsed": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_transmission",
+        "KHR_materials_specular",
+        "KHR_materials_ior"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "foh",
+      "path": "foh.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -4.400000095367432,
+          0.0,
+          31.869998931884766
+        ],
+        "max": [
+          4.400000095367432,
+          1.3450000286102295,
+          35.32999801635742
+        ]
+      },
+      "sourceObjects": 105,
+      "sourceDrawPrimitives": 105,
+      "sourceTriangles": 15356,
+      "degenerateTrianglesRemoved": 144,
+      "bytes": 978336,
+      "sha256": "4a7c3b8b00cf5dc8bff920658c4a037baf3ed2b1f8395b661f4e4e05497d9d55",
+      "nodeCount": 9,
+      "meshCount": 9,
+      "drawPrimitives": 9,
+      "triangles": 15212,
+      "materialCount": 9,
+      "materials": [
+        {
+          "name": "Acoustic panels · absorptive charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Brushed metal · satin aluminum",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Cement-gray underside slab",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Glass · optical lens",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": [
+            "KHR_materials_clearcoat",
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ]
+        },
+        {
+          "name": "LED casing · dark powder coat",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "LED standby panel",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [],
+          "extensions": []
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker casing · textured graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Speaker grille · microperforated steel",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 18,
+      "embeddedImageCount": 16,
+      "embeddedImageBytes": 488976,
+      "extensionsUsed": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_transmission",
+        "KHR_materials_specular",
+        "KHR_materials_ior"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "interior",
+      "path": "interior.glb",
+      "type": "static-geometry",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "venue-world",
+      "loadGroup": "concert",
+      "bounds": {
+        "min": [
+          -29.934999465942383,
+          0.0,
+          -39.43000030517578
+        ],
+        "max": [
+          29.934999465942383,
+          17.299999237060547,
+          39.43000030517578
+        ]
+      },
+      "sourceObjects": 238,
+      "sourceDrawPrimitives": 238,
+      "sourceTriangles": 27624,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 1556544,
+      "sha256": "db95ac4eb393710a5e71f923a9e9d131d2d66e3e4a4f9660160acb04bab10483",
+      "nodeCount": 4,
+      "meshCount": 4,
+      "drawPrimitives": 4,
+      "triangles": 27624,
+      "materialCount": 4,
+      "materials": [
+        {
+          "name": "Concrete · ash precast",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Wall acoustic liner · graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Wall paint · neutral mineral gray",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 12,
+      "embeddedImageCount": 11,
+      "embeddedImageBytes": 615746,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "seat-floor",
+      "path": "seat-floor.glb",
+      "type": "seat-prototype",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "instance-local",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -0.2630000114440918,
+          0.0,
+          -0.2750000059604645
+        ],
+        "max": [
+          0.2630000114440918,
+          0.8450000286102295,
+          0.20900000631809235
+        ]
+      },
+      "sourceObjects": 1,
+      "sourceDrawPrimitives": 6,
+      "sourceTriangles": 6016,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 545760,
+      "sha256": "a1d4409aaa062a6ae73f38391928fc000e3c7729a3792f01e8625efc83dd67b5",
+      "nodeCount": 6,
+      "meshCount": 6,
+      "drawPrimitives": 6,
+      "triangles": 6016,
+      "materialCount": 6,
+      "materials": [
+        {
+          "name": "Brushed metal · anodized hinge",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Rubber · chair glides",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat plastic · charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat upholstery · charcoal welt",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat upholstery · slate navy",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 18,
+      "embeddedImageCount": 17,
+      "embeddedImageBytes": 364057,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "seat-grandstand",
+      "path": "seat-grandstand.glb",
+      "type": "seat-prototype",
+      "lod": "LOD0",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "instance-local",
+      "loadGroup": "booking",
+      "bounds": {
+        "min": [
+          -0.2915000021457672,
+          0.0,
+          -0.28299999237060547
+        ],
+        "max": [
+          0.2915000021457672,
+          0.8460000157356262,
+          0.21721099317073822
+        ]
+      },
+      "sourceObjects": 1,
+      "sourceDrawPrimitives": 4,
+      "sourceTriangles": 4144,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 388248,
+      "sha256": "f9b97bb73ba52f9884d287fd53b32f2d462fb8f4bff2f7477f3adf01446cd74a",
+      "nodeCount": 4,
+      "meshCount": 4,
+      "drawPrimitives": 4,
+      "triangles": 4144,
+      "materialCount": 4,
+      "materials": [
+        {
+          "name": "Brushed metal · anodized hinge",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat plastic · muted navy",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat upholstery · stand insert",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 12,
+      "embeddedImageCount": 12,
+      "embeddedImageBytes": 263533,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "seat-floor-overview",
+      "path": "seat-floor-overview.glb",
+      "type": "seat-prototype",
+      "lod": "LOD2",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "instance-local",
+      "loadGroup": "seat-overview",
+      "bounds": {
+        "min": [
+          -0.2622864842414856,
+          0.0,
+          -0.2743622362613678
+        ],
+        "max": [
+          0.2624216079711914,
+          0.8446059823036194,
+          0.20849360525608063
+        ]
+      },
+      "sourceObjects": 1,
+      "sourceDrawPrimitives": 6,
+      "sourceTriangles": 1442,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 435684,
+      "sha256": "12c5763d68b4ea8acdc2e68485ebfd4da456d272377f9936b9732c4fe5f89a63",
+      "nodeCount": 6,
+      "meshCount": 6,
+      "drawPrimitives": 6,
+      "triangles": 1442,
+      "materialCount": 6,
+      "materials": [
+        {
+          "name": "Brushed metal · anodized hinge",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Rubber · chair glides",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat plastic · charcoal",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat upholstery · charcoal welt",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat upholstery · slate navy",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 18,
+      "embeddedImageCount": 17,
+      "embeddedImageBytes": 364057,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "id": "seat-grandstand-overview",
+      "path": "seat-grandstand-overview.glb",
+      "type": "seat-prototype",
+      "lod": "LOD2",
+      "dependencies": [],
+      "layoutVersion": "stageview-arena-v1",
+      "coordinates": {
+        "units": "meters",
+        "up": "+Y",
+        "chairForward": "-Z",
+        "blenderToGltf": [
+          "x",
+          "z",
+          "-y"
+        ],
+        "yawAxis": "+Y",
+        "angles": "radians"
+      },
+      "space": "instance-local",
+      "loadGroup": "seat-overview",
+      "bounds": {
+        "min": [
+          -0.29116445779800415,
+          0.0013175688218325377,
+          -0.2824392318725586
+        ],
+        "max": [
+          0.29116445779800415,
+          0.8443387150764465,
+          0.21647070348262787
+        ]
+      },
+      "sourceObjects": 1,
+      "sourceDrawPrimitives": 4,
+      "sourceTriangles": 994,
+      "degenerateTrianglesRemoved": 0,
+      "bytes": 323576,
+      "sha256": "394054b70aea545dbbf275189fca1300684f42048d370581a923839d42d57daf",
+      "nodeCount": 4,
+      "meshCount": 4,
+      "drawPrimitives": 4,
+      "triangles": 994,
+      "materialCount": 4,
+      "materials": [
+        {
+          "name": "Brushed metal · anodized hinge",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Painted steel · satin graphite",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat plastic · muted navy",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        },
+        {
+          "name": "Seat upholstery · stand insert",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "maps": [
+            "baseColorTexture",
+            "metallicRoughnessTexture",
+            "normalTexture"
+          ],
+          "extensions": [
+            "KHR_materials_specular"
+          ]
+        }
+      ],
+      "textureCount": 12,
+      "embeddedImageCount": 12,
+      "embeddedImageBytes": 263533,
+      "extensionsUsed": [
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": []
+    }
+  ],
+  "profiles": {
+    "booking": {
+      "load": [
+        "arena",
+        "floor",
+        "grandstands",
+        "railings",
+        "stage",
+        "audio",
+        "truss",
+        "lighting-equipment",
+        "foh",
+        "seat-floor",
+        "seat-grandstand"
+      ],
+      "hide": [
+        "roof",
+        "interior"
+      ]
+    },
+    "bookingOverview": {
+      "load": [
+        "arena",
+        "floor",
+        "grandstands",
+        "railings",
+        "stage",
+        "audio",
+        "truss",
+        "lighting-equipment",
+        "foh",
+        "seat-floor-overview",
+        "seat-grandstand-overview"
+      ],
+      "hide": [
+        "roof",
+        "interior"
+      ]
+    },
+    "concert": {
+      "load": [
+        "arena",
+        "floor",
+        "grandstands",
+        "railings",
+        "stage",
+        "audio",
+        "truss",
+        "lighting-equipment",
+        "foh",
+        "seat-floor",
+        "seat-grandstand",
+        "roof",
+        "interior"
+      ],
+      "hide": []
+    }
+  }
+}

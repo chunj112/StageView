@@ -199,7 +199,7 @@ async function verify(profile, scenario) {
       await send(domain + '.enable');
     await setMetrics(1440, size);
     await send('Page.navigate', {
-      url: scenario?.startUrl ?? 'http://127.0.0.1:5173/preview',
+      url: scenario?.startUrl ?? (process.env.STAGEVIEW_SITE_URL ?? 'http://127.0.0.1:5173') + '/preview',
     });
     if (scenario?.startUrl)
       return await scenario({

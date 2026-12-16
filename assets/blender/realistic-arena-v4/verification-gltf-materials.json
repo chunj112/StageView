@@ -1,0 +1,130 @@
+{
+  "mode": "temporary GLB inspection; no scene distributed",
+  "sample_objects": [
+    "vip-floor-A-1-1",
+    "left-grandstand-B-3-10",
+    "Tier left-grandstand 1/1",
+    "Stage deck",
+    "Main LED emitting face",
+    "Moving-head objective"
+  ],
+  "materials": {
+    "LED panels · original concert artwork": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": false,
+      "normal_texture": false,
+      "emissive_texture": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "Glass · optical lens": {
+      "base_color_texture": false,
+      "metallic_roughness_texture": false,
+      "normal_texture": false,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_ior",
+        "KHR_materials_transmission"
+      ]
+    },
+    "Stage floor · dark phenolic sheets": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Concrete · ash precast": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Seat plastic · muted navy": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Seat upholstery · stand insert": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Painted steel · satin graphite": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Brushed metal · anodized hinge": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Seat plastic · charcoal": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Seat upholstery · charcoal welt": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Seat upholstery · slate navy": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    "Rubber · chair glides": {
+      "base_color_texture": true,
+      "metallic_roughness_texture": true,
+      "normal_texture": true,
+      "emissive_texture": false,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    }
+  },
+  "extensions": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_transmission",
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular",
+    "KHR_materials_ior"
+  ]
+}

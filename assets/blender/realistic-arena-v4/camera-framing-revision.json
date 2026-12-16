@@ -1,0 +1,8 @@
+{
+  "before": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4",
+  "after": "bb3e8fc46523299bed9aa44eca5bd9e85c72ed853c328d1d22a98e3f89552d9d",
+  "view": "13-near-top",
+  "only_change": "orthographic scale of newly added 3D04 BOOKING NEAR TOP camera",
+  "before_m": 110.0,
+  "after_m": 160.30215454101562
+}

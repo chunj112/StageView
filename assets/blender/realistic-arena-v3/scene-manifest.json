@@ -1,0 +1,79 @@
+{
+  "source_sha256": "3e73b0adec2730742c282218c16843c3b77080605488b7bf478b7056baf9405d",
+  "layout_seats": 1200,
+  "blender": "5.3.1",
+  "views": [
+    {
+      "id": "01-overview",
+      "camera": "ARENA_OVERVIEW",
+      "scene": "01 | Booking Overview",
+      "seat": null
+    },
+    {
+      "id": "02-top",
+      "camera": "TOP_VIEW",
+      "scene": "01 | Booking Overview",
+      "seat": null
+    },
+    {
+      "id": "03-floor-seat",
+      "camera": "FLOOR_SEAT_CLOSEUP",
+      "scene": "01 | Booking Overview",
+      "seat": null
+    },
+    {
+      "id": "04-grandstand-seat",
+      "camera": "GRANDSTAND_SEAT_CLOSEUP",
+      "scene": "01 | Booking Overview",
+      "seat": null
+    },
+    {
+      "id": "05-stage",
+      "camera": "STAGE_CLOSEUP",
+      "scene": "02 | Concert Interior",
+      "seat": null
+    },
+    {
+      "id": "06-vip",
+      "camera": "VIP_FIRST_PERSON",
+      "scene": "02 | Concert Interior",
+      "seat": "vip-floor-A-2-10"
+    },
+    {
+      "id": "07-premium",
+      "camera": "PREMIUM_FIRST_PERSON",
+      "scene": "02 | Concert Interior",
+      "seat": "premium-floor-B-6-5"
+    },
+    {
+      "id": "08-left",
+      "camera": "LEFT_GRANDSTAND",
+      "scene": "02 | Concert Interior",
+      "seat": "left-grandstand-C-3-6"
+    },
+    {
+      "id": "09-right",
+      "camera": "RIGHT_GRANDSTAND",
+      "scene": "02 | Concert Interior",
+      "seat": "right-grandstand-B-3-5"
+    },
+    {
+      "id": "10-rear",
+      "camera": "REAR_GRANDSTAND",
+      "scene": "02 | Concert Interior",
+      "seat": "rear-grandstand-B-5-8"
+    },
+    {
+      "id": "11-rear-edge-a",
+      "camera": "REAR_EDGE_A",
+      "scene": "02 | Concert Interior",
+      "seat": "rear-grandstand-A-1-1"
+    },
+    {
+      "id": "12-rear-edge-d",
+      "camera": "REAR_EDGE_D",
+      "scene": "02 | Concert Interior",
+      "seat": "rear-grandstand-D-1-10"
+    }
+  ]
+}

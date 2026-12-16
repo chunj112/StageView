@@ -15,12 +15,11 @@ GLB cutaway **4,42 MB**, dùng một mesh ghế và năm nhóm instancing. Số 
 
 ## Tái lập bằng PowerShell từ thư mục gốc StageView
 
-Để dựng lại từ mốc 3D.01, đặt bản gốc và CSV do chủ dự án lưu riêng trong thư mục StageView-3D01 và thêm Blender vào PATH. Không cần các tệp mốc để mở bản 3D.02 đã tạo.
-
 ```powershell
+# Set STAGEVIEW_BLENDER_EXE to the path to your Blender executable.
 $arenaV2 = Join-Path $PWD 'assets\blender\realistic-arena-v2'
-$arenaSource = (Resolve-Path '.\StageView-3D01').Path
-$arenaBlender = (Get-Command blender.exe -ErrorAction Stop).Source
+$arenaSource = $env:STAGEVIEW_BLENDER_SOURCE_DIR
+$arenaBlender = $env:STAGEVIEW_BLENDER_EXE
 $arenaCsv = Join-Path $arenaSource 'stageview-seat-mapping.csv'
 $arenaLayout = Join-Path $arenaV2 'layout-source.json'
 $arenaBlend = Join-Path $arenaV2 'StageView-3D02.blend'

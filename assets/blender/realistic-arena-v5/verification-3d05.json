@@ -1,0 +1,974 @@
+{
+  "scenes": {
+    "01 | Booking Overview": {
+      "sections": {
+        "vip-floor": 240,
+        "premium-floor": 360,
+        "left-grandstand": 200,
+        "right-grandstand": 200,
+        "rear-grandstand": 200
+      },
+      "seats": 1200,
+      "max_position_m": 0.0,
+      "max_facing_vector_error": 1.884864366154897e-07,
+      "mounting_rays": 3600,
+      "max_support_gap_m": 0.005000012516975405,
+      "overlapping_footprints": [],
+      "geometry": {
+        "unique_meshes": 2031,
+        "unique_mesh_faces": 22473,
+        "coincident_identical_objects": [],
+        "degenerate_face_or_invalid_normal": [],
+        "missing_or_short_uv": [],
+        "nonfinite_uv": []
+      },
+      "closed_shells": {
+        "StageView 3D.03 | Fixed folding stand chair": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 0.029695138493778517
+        },
+        "StageView 3D.03 | Upholstered event floor chair": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 0.03308658624053295
+        },
+        "Rounded concrete foundation": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 4547.624275627764
+        },
+        "Stage deck": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 463.3805828323208
+        },
+        "Runway": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 56.61532955539243
+        },
+        "Thrust platform": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 30.812289370143613
+        }
+      },
+      "camera_checks": {
+        "DEFAULT_OVERVIEW": {
+          "group": "overview",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "TOP_VIEW": {
+          "group": "overview",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "FRONT_OVERVIEW": {
+          "group": "overview",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "REAR_OVERVIEW": {
+          "group": "overview",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "LEFT_OVERVIEW": {
+          "group": "overview",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "RIGHT_OVERVIEW": {
+          "group": "overview",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "FLOOR_SEAT_CLOSEUP": {
+          "group": "detail",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "GRANDSTAND_SEAT_CLOSEUP": {
+          "group": "detail",
+          "scene": "01 | Booking Overview",
+          "lighting": "Booking Mode",
+          "seat_id": null,
+          "fov_y": null
+        }
+      },
+      "visibility": {
+        "stage_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "new_blocked": [],
+          "no_longer_blocked": []
+        },
+        "led_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "new_blocked": [],
+          "no_longer_blocked": []
+        }
+      }
+    },
+    "02 | Concert Interior": {
+      "sections": {
+        "vip-floor": 240,
+        "premium-floor": 360,
+        "left-grandstand": 200,
+        "right-grandstand": 200,
+        "rear-grandstand": 200
+      },
+      "seats": 1200,
+      "max_position_m": 0.0,
+      "max_facing_vector_error": 1.884864366154897e-07,
+      "mounting_rays": 3600,
+      "max_support_gap_m": 0.005000012516975405,
+      "overlapping_footprints": [],
+      "geometry": {
+        "unique_meshes": 3139,
+        "unique_mesh_faces": 30681,
+        "coincident_identical_objects": [],
+        "degenerate_face_or_invalid_normal": [],
+        "missing_or_short_uv": [],
+        "nonfinite_uv": []
+      },
+      "closed_shells": {
+        "StageView 3D.03 | Fixed folding stand chair": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 0.029695138493778517
+        },
+        "StageView 3D.03 | Upholstered event floor chair": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 0.03308658624053295
+        },
+        "Rounded concrete foundation": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 4547.624275627764
+        },
+        "Stage deck": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 463.3805828323208
+        },
+        "Runway": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 56.61532955539243
+        },
+        "Thrust platform": {
+          "nonmanifold_edges": 0,
+          "signed_volume_m3": 30.812289370143613
+        }
+      },
+      "camera_checks": {
+        "STAGE_CLOSEUP": {
+          "group": "detail",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "TRUSS_CLOSEUP": {
+          "group": "detail",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "AUDIO_CLOSEUP": {
+          "group": "detail",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "CEILING_CLOSEUP": {
+          "group": "detail",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": null,
+          "fov_y": null
+        },
+        "VIP_FRONT": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "vip-floor-A-1-9",
+          "fov_y": 65
+        },
+        "VIP_MIDDLE": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "vip-floor-B-4-7",
+          "fov_y": 65
+        },
+        "PREMIUM_FRONT": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "premium-floor-B-1-5",
+          "fov_y": 65
+        },
+        "PREMIUM_REAR": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "premium-floor-B-12-5",
+          "fov_y": 65
+        },
+        "LEFT_LOW": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "left-grandstand-C-1-6",
+          "fov_y": 65
+        },
+        "LEFT_HIGH": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "left-grandstand-C-5-6",
+          "fov_y": 65
+        },
+        "RIGHT_LOW": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "right-grandstand-B-1-5",
+          "fov_y": 65
+        },
+        "RIGHT_HIGH": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "right-grandstand-B-5-5",
+          "fov_y": 65
+        },
+        "REAR_LOW": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "rear-grandstand-B-1-8",
+          "fov_y": 65
+        },
+        "REAR_HIGH": {
+          "group": "pov",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "rear-grandstand-B-5-8",
+          "fov_y": 65
+        },
+        "LOOK_LEFT": {
+          "group": "look",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "premium-floor-B-6-5",
+          "fov_y": 65
+        },
+        "LOOK_RIGHT": {
+          "group": "look",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "premium-floor-B-6-5",
+          "fov_y": 65
+        },
+        "LOOK_BACK": {
+          "group": "look",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "premium-floor-B-6-5",
+          "fov_y": 65
+        },
+        "LOOK_UP": {
+          "group": "look",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "rear-grandstand-C-3-3",
+          "fov_y": 65
+        },
+        "REAR_EDGE_A": {
+          "group": "edge",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "rear-grandstand-A-1-1",
+          "fov_y": 65
+        },
+        "REAR_EDGE_D": {
+          "group": "edge",
+          "scene": "02 | Concert Interior",
+          "lighting": "Concert Mode",
+          "seat_id": "rear-grandstand-D-1-10",
+          "fov_y": 65
+        }
+      },
+      "visibility": {
+        "stage_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "new_blocked": [],
+          "no_longer_blocked": []
+        },
+        "led_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "new_blocked": [],
+          "no_longer_blocked": []
+        }
+      }
+    }
+  },
+  "packed_images": [
+    {
+      "name": "StageView · original terrain signal",
+      "size": [
+        512,
+        256
+      ],
+      "bytes": 130422
+    },
+    {
+      "name": "SV04 base color | Acoustic panels · absorptive charcoal",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 71509
+    },
+    {
+      "name": "SV04 base color | Brushed metal · anodized hinge",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 20030
+    },
+    {
+      "name": "SV04 base color | Brushed metal · satin aluminum",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 20882
+    },
+    {
+      "name": "SV04 base color | Ceiling · sealed acoustic cassette",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 81760
+    },
+    {
+      "name": "SV04 base color | Concrete · abrasive stair nosing",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 23589
+    },
+    {
+      "name": "SV04 base color | Concrete · ash precast",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 72626
+    },
+    {
+      "name": "SV04 base color | LED casing · dark powder coat",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 21261
+    },
+    {
+      "name": "SV04 base color | Painted steel · satin graphite",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 21971
+    },
+    {
+      "name": "SV04 base color | Rubber flooring · graphite arena",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 21836
+    },
+    {
+      "name": "SV04 base color | Rubber · chair glides",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 19336
+    },
+    {
+      "name": "SV04 base color | Rubber · safety and deck seams",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 17078
+    },
+    {
+      "name": "SV04 base color | Seat plastic · charcoal",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 20153
+    },
+    {
+      "name": "SV04 base color | Seat plastic · muted navy",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 21746
+    },
+    {
+      "name": "SV04 base color | Seat upholstery · charcoal welt",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 20226
+    },
+    {
+      "name": "SV04 base color | Seat upholstery · slate navy",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 21649
+    },
+    {
+      "name": "SV04 base color | Seat upholstery · stand insert",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 20962
+    },
+    {
+      "name": "SV04 base color | Speaker casing · textured graphite",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 20987
+    },
+    {
+      "name": "SV04 base color | Speaker grille · microperforated steel",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 17607
+    },
+    {
+      "name": "SV04 base color | Stage floor · dark phenolic sheets",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 62630
+    },
+    {
+      "name": "SV04 base color | Wall acoustic liner · graphite",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 78711
+    },
+    {
+      "name": "SV04 base color | Wall paint · neutral mineral gray",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 67801
+    },
+    {
+      "name": "SV04 roughness | acoustic 0.89",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 55968
+    },
+    {
+      "name": "SV04 roughness | acoustic 0.92",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 55850
+    },
+    {
+      "name": "SV04 roughness | acoustic 0.93",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 55698
+    },
+    {
+      "name": "SV04 roughness | brushed 0.4",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 14166
+    },
+    {
+      "name": "SV04 roughness | brushed 0.44",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 14206
+    },
+    {
+      "name": "SV04 roughness | coated 0.54",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16565
+    },
+    {
+      "name": "SV04 roughness | coated 0.56",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16599
+    },
+    {
+      "name": "SV04 roughness | coated 0.67",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16607
+    },
+    {
+      "name": "SV04 roughness | concrete 0.8",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 44422
+    },
+    {
+      "name": "SV04 roughness | concrete 0.83",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 44237
+    },
+    {
+      "name": "SV04 roughness | deck 0.65",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 49501
+    },
+    {
+      "name": "SV04 roughness | grille 0.66",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 13106
+    },
+    {
+      "name": "SV04 roughness | plastic 0.48",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16476
+    },
+    {
+      "name": "SV04 roughness | plastic 0.49",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16464
+    },
+    {
+      "name": "SV04 roughness | rubber 0.72",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16680
+    },
+    {
+      "name": "SV04 roughness | rubber 0.84",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16688
+    },
+    {
+      "name": "SV04 roughness | rubber 0.88",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16676
+    },
+    {
+      "name": "SV04 roughness | rubber 0.89",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16727
+    },
+    {
+      "name": "SV04 roughness | woven 0.79",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16012
+    },
+    {
+      "name": "SV04 roughness | woven 0.82",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16023
+    },
+    {
+      "name": "SV04 roughness | woven 0.83",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 16022
+    },
+    {
+      "name": "SV04 tangent normal | acoustic",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 108363
+    },
+    {
+      "name": "SV04 tangent normal | brushed",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 22749
+    },
+    {
+      "name": "SV04 tangent normal | coated",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 28747
+    },
+    {
+      "name": "SV04 tangent normal | concrete",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 78099
+    },
+    {
+      "name": "SV04 tangent normal | deck",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 83258
+    },
+    {
+      "name": "SV04 tangent normal | grille",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 22231
+    },
+    {
+      "name": "SV04 tangent normal | plastic",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 28667
+    },
+    {
+      "name": "SV04 tangent normal | rubber",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 28700
+    },
+    {
+      "name": "SV04 tangent normal | woven",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 34503
+    }
+  ],
+  "master_sha256": "11e5c42b6af1eab7e86328eae42560929dc9fb6727efa1a2bcc4f1b5e546abb5",
+  "source_sha256": "bb3e8fc46523299bed9aa44eca5bd9e85c72ed853c328d1d22a98e3f89552d9d"
+}

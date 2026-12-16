@@ -1,6 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { io } from 'socket.io-client';
 import { seatsByInstance } from '../venue3d/seating/venueLayout';
+import { layoutVersion } from '../venue3d/assets/approvedLayout';
 import {
   api,
   apiEnabled,
@@ -8,7 +9,8 @@ import {
   type InventorySeat,
 } from './bookingApi';
 
-const layoutVersion = 'stageview-arena-v1';
+const seatIds = new Set(seatsByInstance.map(seat => seat.id));
+const emptyRows = new Map<string, InventorySeat>();
 interface Physical {
   id: string;
   sectionId: string;
@@ -76,41 +78,44 @@ export function matchesPhysicalLayout(layout: Layout) {
 }
 
 export function useLiveInventory(eventId: string) {
-  const [rows, setRows] = useState<Map<string, InventorySeat>>(() => new Map());
-  const [ready, setReady] = useState(!apiEnabled);
+  const [inventory, setInventory] = useState({ eventId: '', rows: emptyRows });
+  const [readyFor, setReadyFor] = useState('');
   const [error, setError] = useState('');
   const [nonce, setNonce] = useState(0);
+  const syncKey = eventId + ':' + nonce;
   const refresh = useCallback(() => setNonce((value) => value + 1), []);
   useEffect(() => {
     if (!apiEnabled) return;
     let active = true;
     let revision = 0;
     let approved = false;
+    let buffered = new Map<string, InventorySeat>();
     const request = async () => {
       const sequence = ++revision;
       try {
-        if (!approved) {
-          const layout = await api<Layout>(`/events/${eventId}/layout`);
-          if (!matchesPhysicalLayout(layout))
-            throw new Error(
-              'Layout của máy chủ không khớp arena trên thiết bị này.',
-            );
-          approved = true;
-        }
+        const layout = await api<Layout>(`/events/${eventId}/layout`);
+        if (!matchesPhysicalLayout(layout))
+          throw new Error('Layout của máy chủ không khớp arena trên thiết bị này.');
         const data = await api<Snapshot>(`/events/${eventId}/seats`);
         if (
           data.layoutVersion !== layoutVersion ||
           data.eventId !== eventId ||
-          data.seats.length !== seatsByInstance.length
+          data.seats.length !== seatsByInstance.length ||
+          new Set(data.seats.map(seat => seat.seatId)).size !== seatIds.size ||
+          new Set(data.seats.map(seat => seat.eventSeatId)).size !== seatIds.size ||
+          data.seats.some(seat => !seatIds.has(seat.seatId) || !seat.eventSeatId)
         )
           throw new Error('Bản tồn kho không khớp sơ đồ.');
         if (!active || sequence !== revision) return;
-        setRows((current) => mergeSeatVersions(current, data.seats));
+        approved = true;
+        update([...data.seats, ...buffered.values()]);
+        buffered.clear();
         setError('');
-        setReady(true);
+        setReadyFor(syncKey);
       } catch (e) {
         if (!active || sequence !== revision) return;
-        setReady(false);
+        approved = false;
+        setReadyFor('');
         setError(
           e instanceof Error && /^(Layout|Bản tồn kho)/.test(e.message)
             ? e.message
@@ -125,9 +130,17 @@ export function useLiveInventory(eventId: string) {
         if (active) void request();
       });
     });
+    function update(seats: InventorySeat[]) {
+      setInventory(current => ({
+        eventId,
+        rows: mergeSeatVersions(current.eventId === eventId ? current.rows : emptyRows, seats),
+      }));
+    }
     const apply = (data: Notice) => {
-      if (data.eventId === eventId)
-        setRows((current) => mergeSeatVersions(current, data.seats));
+      if (data.eventId !== eventId) return;
+      const incoming = data.seats.filter(seat => seatIds.has(seat.seatId));
+      if (approved) update(incoming);
+      else buffered = mergeSeatVersions(buffered, incoming);
     };
     channels.forEach((channel) => socket.on(channel, apply));
     socket.connect();
@@ -136,6 +149,7 @@ export function useLiveInventory(eventId: string) {
       socket.disconnect();
       socket.removeAllListeners();
     };
-  }, [eventId, nonce]);
-  return { rows, ready, error, refresh };
+  }, [eventId, syncKey]);
+  return { rows: inventory.eventId === eventId ? inventory.rows : emptyRows,
+    ready: !apiEnabled || readyFor === syncKey, error, refresh };
 }

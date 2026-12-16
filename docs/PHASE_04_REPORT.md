@@ -24,7 +24,7 @@ Không tìm thấy Blender trong PATH hoặc các thư mục cài đặt đã ki
 
 - Arena vẫn dùng cùng layout và 1.200 Seat ID. Mặt bậc, lan can, hành lang, tường, sàn sân khấu và đệm ghế có vật liệu phân biệt rõ hơn. Vách và giàn trần bổ sung chỉ hiện khi vào góc nhìn ghế.
 - Sân khấu dùng một GLB tự tạo 51.900 byte cho module line array, lặp bằng instancing. Đèn moving head có gá, lăng kính sáng, chùm sáng nhẹ theo preset và LED có chuyển màu chậm ở High. Quầng High là hiệu ứng additive cục bộ.
-- So với [ảnh Phase 02](references/phase-02/overview.png) và [góc nhìn ghế Phase 03](references/phase-03/seat-view-grandstand.png), ghế và sàn có chi tiết bề mặt ở cự ly gần, thiết bị sân khấu có lớp rõ hơn, và khán đài phía sau nhìn thấy vách và kết cấu trần. Không có file concept gốc để so trực tiếp.
+- So với ảnh Phase 02 (ngoài snapshot public) và góc nhìn ghế Phase 03 (ngoài snapshot public), ghế và sàn có chi tiết bề mặt ở cự ly gần, thiết bị sân khấu có lớp rõ hơn, và khán đài phía sau nhìn thấy vách và kết cấu trần. Không có file concept gốc để so trực tiếp.
 - [Pipeline và hướng dẫn Blender](ASSET_PIPELINE.md) · [Preset và tối ưu](GRAPHICS_QUALITY.md) · [Nguồn tài nguyên và giấy phép](../assets/licenses/README.md)
 
 ## Kiểm thử
@@ -60,18 +60,18 @@ Chrome 158 headless, WebGL 2 qua ANGLE Direct3D 11 với Intel UHD Graphics và 
 
 | Góc nhìn | Ảnh |
 | --- | --- |
-| Overall arena | [Overview](references/phase-04/overview.png) |
-| Top View | [Mặt bằng từ trên](references/phase-04/top.png) |
-| Cận sân khấu | [Sân khấu, loa và đèn](references/phase-04/close-stage.png) |
-| Cận ghế | [Ghế và bậc khán đài phải](references/phase-04/close-seating.png) |
-| VIP hàng đầu | [vip-floor-A-1-14](references/phase-04/vip-front.png) |
-| VIP gần runway | [vip-floor-A-5-14](references/phase-04/vip-runway.png) |
-| Premium ở giữa | [premium-floor-B-6-1](references/phase-04/premium-center.png) |
-| Premium phía sau | [premium-floor-A-12-1](references/phase-04/premium-rear.png) |
-| Khán đài trái | [left-grandstand-A-5-1](references/phase-04/standard-left.png) |
-| Khán đài phải | [right-grandstand-A-5-1](references/phase-04/standard-right.png) |
-| Khán đài sau | [rear-grandstand-A-5-1](references/phase-04/standard-rear.png) |
-| Khung mobile | [Auto chọn Low](references/phase-04/mobile-low.png) |
+| Overall arena | Overview (ngoài snapshot public) |
+| Top View | Mặt bằng từ trên (ngoài snapshot public) |
+| Cận sân khấu | Sân khấu, loa và đèn (ngoài snapshot public) |
+| Cận ghế | Ghế và bậc khán đài phải (ngoài snapshot public) |
+| VIP hàng đầu | vip-floor-A-1-14 (ngoài snapshot public) |
+| VIP gần runway | vip-floor-A-5-14 (ngoài snapshot public) |
+| Premium ở giữa | premium-floor-B-6-1 (ngoài snapshot public) |
+| Premium phía sau | premium-floor-A-12-1 (ngoài snapshot public) |
+| Khán đài trái | left-grandstand-A-5-1 (ngoài snapshot public) |
+| Khán đài phải | right-grandstand-A-5-1 (ngoài snapshot public) |
+| Khán đài sau | rear-grandstand-A-5-1 (ngoài snapshot public) |
+| Khung mobile | Auto chọn Low (ngoài snapshot public) |
 
 Bảy góc ghế được đối chiếu với tầm mắt world space, hướng về stage target và cùng FOV 65°. Sàn ở cao độ mắt 1,20 m; các ghế hàng năm của khán đài ở cao độ mắt 4,46 m.
 

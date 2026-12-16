@@ -1,0 +1,872 @@
+{
+  "source_sha256": "429781f2d441c463129d1d2cd7e68a492c2da4cc6b3e3bca97c85dd06d1ed4f4",
+  "scenes": {
+    "01 | Booking Overview": {
+      "seat_count": 1200,
+      "camera_eyes": 22,
+      "max_position_error_m": 0,
+      "max_yaw_vector_error": 1.884864366154897e-07,
+      "inherited_object_matrices_and_cameras": 3277,
+      "inherited_mesh_geometries": 1974,
+      "visibility": {
+        "stage_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        },
+        "led_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        }
+      }
+    },
+    "02 | Concert Interior": {
+      "seat_count": 1200,
+      "camera_eyes": 22,
+      "max_position_error_m": 0,
+      "max_yaw_vector_error": 1.884864366154897e-07,
+      "inherited_object_matrices_and_cameras": 4307,
+      "inherited_mesh_geometries": 3004,
+      "visibility": {
+        "stage_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                -0.0306,
+                -0.2135,
+                0.5467
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.5839,
+                -17.5112,
+                1.7667
+              ],
+              "in_blocker_space": [
+                0.0306,
+                -0.2136,
+                0.5467
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        },
+        "led_center": {
+          "clear": 1198,
+          "obstructed": 2,
+          "known_seats": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "all_obstructions": {
+            "rear-grandstand-A-1-1": {
+              "by": "left-grandstand-D-2-10",
+              "at": [
+                -19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                -0.0835,
+                -0.2106,
+                0.6007
+              ]
+            },
+            "rear-grandstand-D-1-10": {
+              "by": "right-grandstand-A-2-1",
+              "at": [
+                19.6318,
+                -17.4886,
+                1.8207
+              ],
+              "in_blocker_space": [
+                0.0835,
+                -0.2106,
+                0.6007
+              ]
+            }
+          },
+          "new_blocked": [],
+          "new_clear": []
+        }
+      }
+    }
+  },
+  "surfaces": {
+    "Acoustic panels · absorptive charcoal": {
+      "repeat_m": 0.48,
+      "maps": [
+        "SV04 base color | Acoustic panels · absorptive charcoal",
+        "SV04 roughness | acoustic 0.92",
+        "SV04 tangent normal | acoustic"
+      ]
+    },
+    "Brushed metal · anodized hinge": {
+      "repeat_m": 0.22,
+      "maps": [
+        "SV04 base color | Brushed metal · anodized hinge",
+        "SV04 roughness | brushed 0.44",
+        "SV04 tangent normal | brushed"
+      ]
+    },
+    "Brushed metal · satin aluminum": {
+      "repeat_m": 0.45,
+      "maps": [
+        "SV04 base color | Brushed metal · satin aluminum",
+        "SV04 roughness | brushed 0.4",
+        "SV04 tangent normal | brushed"
+      ]
+    },
+    "Ceiling · sealed acoustic cassette": {
+      "repeat_m": 0.63,
+      "maps": [
+        "SV04 base color | Ceiling · sealed acoustic cassette",
+        "SV04 roughness | acoustic 0.89",
+        "SV04 tangent normal | acoustic"
+      ]
+    },
+    "Concrete · abrasive stair nosing": {
+      "repeat_m": 0.3,
+      "maps": [
+        "SV04 base color | Concrete · abrasive stair nosing",
+        "SV04 roughness | rubber 0.84",
+        "SV04 tangent normal | rubber"
+      ]
+    },
+    "Concrete · ash precast": {
+      "repeat_m": 1.25,
+      "maps": [
+        "SV04 base color | Concrete · ash precast",
+        "SV04 roughness | concrete 0.8",
+        "SV04 tangent normal | concrete"
+      ]
+    },
+    "Glass · optical lens": {
+      "repeat_m": null,
+      "maps": []
+    },
+    "LED casing · dark powder coat": {
+      "repeat_m": 0.38,
+      "maps": [
+        "SV04 base color | LED casing · dark powder coat",
+        "SV04 roughness | coated 0.56",
+        "SV04 tangent normal | coated"
+      ]
+    },
+    "LED panels · original concert artwork": {
+      "repeat_m": null,
+      "maps": [
+        "StageView · original terrain signal"
+      ]
+    },
+    "Painted steel · satin graphite": {
+      "repeat_m": 0.32,
+      "maps": [
+        "SV04 base color | Painted steel · satin graphite",
+        "SV04 roughness | coated 0.54",
+        "SV04 tangent normal | coated"
+      ]
+    },
+    "Rubber flooring · graphite arena": {
+      "repeat_m": 1.15,
+      "maps": [
+        "SV04 base color | Rubber flooring · graphite arena",
+        "SV04 roughness | rubber 0.72",
+        "SV04 tangent normal | rubber"
+      ]
+    },
+    "Rubber · chair glides": {
+      "repeat_m": 0.15,
+      "maps": [
+        "SV04 base color | Rubber · chair glides",
+        "SV04 roughness | rubber 0.89",
+        "SV04 tangent normal | rubber"
+      ]
+    },
+    "Rubber · safety and deck seams": {
+      "repeat_m": 0.25,
+      "maps": [
+        "SV04 base color | Rubber · safety and deck seams",
+        "SV04 roughness | rubber 0.88",
+        "SV04 tangent normal | rubber"
+      ]
+    },
+    "Seat plastic · charcoal": {
+      "repeat_m": 0.23,
+      "maps": [
+        "SV04 base color | Seat plastic · charcoal",
+        "SV04 roughness | plastic 0.49",
+        "SV04 tangent normal | plastic"
+      ]
+    },
+    "Seat plastic · muted navy": {
+      "repeat_m": 0.23,
+      "maps": [
+        "SV04 base color | Seat plastic · muted navy",
+        "SV04 roughness | plastic 0.48",
+        "SV04 tangent normal | plastic"
+      ]
+    },
+    "Seat upholstery · charcoal welt": {
+      "repeat_m": 0.1,
+      "maps": [
+        "SV04 base color | Seat upholstery · charcoal welt",
+        "SV04 roughness | woven 0.82",
+        "SV04 tangent normal | woven"
+      ]
+    },
+    "Seat upholstery · slate navy": {
+      "repeat_m": 0.11,
+      "maps": [
+        "SV04 base color | Seat upholstery · slate navy",
+        "SV04 roughness | woven 0.83",
+        "SV04 tangent normal | woven"
+      ]
+    },
+    "Seat upholstery · stand insert": {
+      "repeat_m": 0.15,
+      "maps": [
+        "SV04 base color | Seat upholstery · stand insert",
+        "SV04 roughness | woven 0.79",
+        "SV04 tangent normal | woven"
+      ]
+    },
+    "Speaker casing · textured graphite": {
+      "repeat_m": 0.45,
+      "maps": [
+        "SV04 base color | Speaker casing · textured graphite",
+        "SV04 roughness | coated 0.67",
+        "SV04 tangent normal | coated"
+      ]
+    },
+    "Speaker grille · microperforated steel": {
+      "repeat_m": 0.24,
+      "maps": [
+        "SV04 base color | Speaker grille · microperforated steel",
+        "SV04 roughness | grille 0.66",
+        "SV04 tangent normal | grille"
+      ]
+    },
+    "Stage floor · dark phenolic sheets": {
+      "repeat_m": 1.22,
+      "maps": [
+        "SV04 base color | Stage floor · dark phenolic sheets",
+        "SV04 roughness | deck 0.65",
+        "SV04 tangent normal | deck"
+      ]
+    },
+    "Wall acoustic liner · graphite": {
+      "repeat_m": 0.56,
+      "maps": [
+        "SV04 base color | Wall acoustic liner · graphite",
+        "SV04 roughness | acoustic 0.93",
+        "SV04 tangent normal | acoustic"
+      ]
+    },
+    "Wall paint · neutral mineral gray": {
+      "repeat_m": 1.35,
+      "maps": [
+        "SV04 base color | Wall paint · neutral mineral gray",
+        "SV04 roughness | concrete 0.83",
+        "SV04 tangent normal | concrete"
+      ]
+    }
+  },
+  "packed_textures": {
+    "SV04 base color | Acoustic panels · absorptive charcoal": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 71509,
+      "space": "sRGB"
+    },
+    "SV04 roughness | acoustic 0.92": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 55850,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | acoustic": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 108363,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Brushed metal · anodized hinge": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 20030,
+      "space": "sRGB"
+    },
+    "SV04 roughness | brushed 0.44": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 14206,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | brushed": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 22749,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Brushed metal · satin aluminum": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 20882,
+      "space": "sRGB"
+    },
+    "SV04 roughness | brushed 0.4": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 14166,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Ceiling · sealed acoustic cassette": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 81760,
+      "space": "sRGB"
+    },
+    "SV04 roughness | acoustic 0.89": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 55968,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Concrete · abrasive stair nosing": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 23589,
+      "space": "sRGB"
+    },
+    "SV04 roughness | rubber 0.84": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16688,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | rubber": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 28700,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Concrete · ash precast": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 72626,
+      "space": "sRGB"
+    },
+    "SV04 roughness | concrete 0.8": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 44422,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | concrete": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 78099,
+      "space": "Non-Color"
+    },
+    "SV04 base color | LED casing · dark powder coat": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 21261,
+      "space": "sRGB"
+    },
+    "SV04 roughness | coated 0.56": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16599,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | coated": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 28747,
+      "space": "Non-Color"
+    },
+    "StageView · original terrain signal": {
+      "size": [
+        512,
+        256
+      ],
+      "packed_bytes": 130422,
+      "space": "sRGB"
+    },
+    "SV04 base color | Painted steel · satin graphite": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 21971,
+      "space": "sRGB"
+    },
+    "SV04 roughness | coated 0.54": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16565,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Rubber flooring · graphite arena": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 21836,
+      "space": "sRGB"
+    },
+    "SV04 roughness | rubber 0.72": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16680,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Rubber · chair glides": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 19336,
+      "space": "sRGB"
+    },
+    "SV04 roughness | rubber 0.89": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16727,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Rubber · safety and deck seams": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 17078,
+      "space": "sRGB"
+    },
+    "SV04 roughness | rubber 0.88": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16676,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Seat plastic · charcoal": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 20153,
+      "space": "sRGB"
+    },
+    "SV04 roughness | plastic 0.49": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16464,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | plastic": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 28667,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Seat plastic · muted navy": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 21746,
+      "space": "sRGB"
+    },
+    "SV04 roughness | plastic 0.48": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16476,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Seat upholstery · charcoal welt": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 20226,
+      "space": "sRGB"
+    },
+    "SV04 roughness | woven 0.82": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16023,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | woven": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 34503,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Seat upholstery · slate navy": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 21649,
+      "space": "sRGB"
+    },
+    "SV04 roughness | woven 0.83": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16022,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Seat upholstery · stand insert": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 20962,
+      "space": "sRGB"
+    },
+    "SV04 roughness | woven 0.79": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16012,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Speaker casing · textured graphite": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 20987,
+      "space": "sRGB"
+    },
+    "SV04 roughness | coated 0.67": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 16607,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Speaker grille · microperforated steel": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 17607,
+      "space": "sRGB"
+    },
+    "SV04 roughness | grille 0.66": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 13106,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | grille": {
+      "size": [
+        128,
+        128
+      ],
+      "packed_bytes": 22231,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Stage floor · dark phenolic sheets": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 62630,
+      "space": "sRGB"
+    },
+    "SV04 roughness | deck 0.65": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 49501,
+      "space": "Non-Color"
+    },
+    "SV04 tangent normal | deck": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 83258,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Wall acoustic liner · graphite": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 78711,
+      "space": "sRGB"
+    },
+    "SV04 roughness | acoustic 0.93": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 55698,
+      "space": "Non-Color"
+    },
+    "SV04 base color | Wall paint · neutral mineral gray": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 67801,
+      "space": "sRGB"
+    },
+    "SV04 roughness | concrete 0.83": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_bytes": 44237,
+      "space": "Non-Color"
+    }
+  },
+  "meter_uv_meshes": 2906
+}

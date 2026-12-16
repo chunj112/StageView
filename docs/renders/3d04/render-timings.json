@@ -1,0 +1,121 @@
+{
+  "01-overview": {
+    "seconds": 7.98,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "04-grandstand-seat": {
+    "seconds": 14.73,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "05-stage": {
+    "seconds": 24.08,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "06-vip": {
+    "seconds": 27.07,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "02-top": {
+    "seconds": 10.04,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "03-floor-seat": {
+    "seconds": 14.06,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "07-premium": {
+    "seconds": 29.37,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "08-left": {
+    "seconds": 28.62,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "09-right": {
+    "seconds": 29.74,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "10-rear": {
+    "seconds": 30.38,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "11-rear-edge-a": {
+    "seconds": 33.08,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "12-rear-edge-d": {
+    "seconds": 32.26,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "13-near-top": {
+    "seconds": 7.26,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "bb3e8fc46523299bed9aa44eca5bd9e85c72ed853c328d1d22a98e3f89552d9d"
+  },
+  "14-side": {
+    "seconds": 32.45,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "15-back": {
+    "seconds": 31.1,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "16-ceiling": {
+    "seconds": 31.08,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  },
+  "17-vip-front": {
+    "seconds": 29.71,
+    "samples": 14,
+    "width": 960,
+    "height": 665,
+    "master_sha256": "50d80aa113b1759c65161261b7d987d9d24e1bad367abc5636e825cf736e3ac4"
+  }
+}

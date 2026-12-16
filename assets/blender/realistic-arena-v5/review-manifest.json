@@ -1,0 +1,373 @@
+{
+  "source_sha256": "bb3e8fc46523299bed9aa44eca5bd9e85c72ed853c328d1d22a98e3f89552d9d",
+  "status": "pending owner review",
+  "moved_to_interior_only": [
+    "Rated hanger plate",
+    "Rated hanger plate.001",
+    "Rated hanger plate.002",
+    "Rated hanger plate.003",
+    "Rated hanger plate.004",
+    "Rated hanger plate.005",
+    "Rated hanger plate.006",
+    "Rig suspension cable",
+    "Rig suspension cable.001",
+    "Rig suspension cable.002",
+    "Rig suspension cable.003",
+    "Rig suspension cable.004",
+    "Rig suspension cable.005",
+    "Rig suspension cable.006"
+  ],
+  "cameras": {
+    "DEFAULT_OVERVIEW": {
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "TOP_VIEW": {
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "FRONT_OVERVIEW": {
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "REAR_OVERVIEW": {
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "LEFT_OVERVIEW": {
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "RIGHT_OVERVIEW": {
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "STAGE_CLOSEUP": {
+      "group": "detail",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "FLOOR_SEAT_CLOSEUP": {
+      "group": "detail",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "GRANDSTAND_SEAT_CLOSEUP": {
+      "group": "detail",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "TRUSS_CLOSEUP": {
+      "group": "detail",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "AUDIO_CLOSEUP": {
+      "group": "detail",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "CEILING_CLOSEUP": {
+      "group": "detail",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    "VIP_FRONT": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "vip-floor-A-1-9",
+      "fov_y": 65
+    },
+    "VIP_MIDDLE": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "vip-floor-B-4-7",
+      "fov_y": 65
+    },
+    "PREMIUM_FRONT": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-1-5",
+      "fov_y": 65
+    },
+    "PREMIUM_REAR": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-12-5",
+      "fov_y": 65
+    },
+    "LEFT_LOW": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "left-grandstand-C-1-6",
+      "fov_y": 65
+    },
+    "LEFT_HIGH": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "left-grandstand-C-5-6",
+      "fov_y": 65
+    },
+    "RIGHT_LOW": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "right-grandstand-B-1-5",
+      "fov_y": 65
+    },
+    "RIGHT_HIGH": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "right-grandstand-B-5-5",
+      "fov_y": 65
+    },
+    "REAR_LOW": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-B-1-8",
+      "fov_y": 65
+    },
+    "REAR_HIGH": {
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-B-5-8",
+      "fov_y": 65
+    },
+    "LOOK_LEFT": {
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-6-5",
+      "fov_y": 65
+    },
+    "LOOK_RIGHT": {
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-6-5",
+      "fov_y": 65
+    },
+    "LOOK_BACK": {
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-6-5",
+      "fov_y": 65
+    },
+    "LOOK_UP": {
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-C-3-3",
+      "fov_y": 65
+    },
+    "REAR_EDGE_A": {
+      "group": "edge",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-A-1-1",
+      "fov_y": 65
+    },
+    "REAR_EDGE_D": {
+      "group": "edge",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-D-1-10",
+      "fov_y": 65
+    }
+  },
+  "renders": [
+    {
+      "id": "01-top",
+      "camera": "TOP_VIEW",
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    {
+      "id": "02-overview",
+      "camera": "DEFAULT_OVERVIEW",
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    {
+      "id": "03-side",
+      "camera": "LEFT_OVERVIEW",
+      "group": "overview",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    {
+      "id": "04-stage",
+      "camera": "STAGE_CLOSEUP",
+      "group": "detail",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    {
+      "id": "05-floor-seat",
+      "camera": "FLOOR_SEAT_CLOSEUP",
+      "group": "detail",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    {
+      "id": "06-grandstand-seat",
+      "camera": "GRANDSTAND_SEAT_CLOSEUP",
+      "group": "detail",
+      "scene": "01 | Booking Overview",
+      "lighting": "Booking Mode",
+      "seat_id": null,
+      "fov_y": null
+    },
+    {
+      "id": "07-ceiling",
+      "camera": "LOOK_UP",
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-C-3-3",
+      "fov_y": 65
+    },
+    {
+      "id": "08-vip",
+      "camera": "VIP_FRONT",
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "vip-floor-A-1-9",
+      "fov_y": 65
+    },
+    {
+      "id": "09-premium",
+      "camera": "PREMIUM_REAR",
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-12-5",
+      "fov_y": 65
+    },
+    {
+      "id": "10-left",
+      "camera": "LEFT_LOW",
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "left-grandstand-C-1-6",
+      "fov_y": 65
+    },
+    {
+      "id": "11-right",
+      "camera": "RIGHT_HIGH",
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "right-grandstand-B-5-5",
+      "fov_y": 65
+    },
+    {
+      "id": "12-rear",
+      "camera": "REAR_HIGH",
+      "group": "pov",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-B-5-8",
+      "fov_y": 65
+    },
+    {
+      "id": "13-look-left",
+      "camera": "LOOK_LEFT",
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-6-5",
+      "fov_y": 65
+    },
+    {
+      "id": "14-look-right",
+      "camera": "LOOK_RIGHT",
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-6-5",
+      "fov_y": 65
+    },
+    {
+      "id": "15-look-back",
+      "camera": "LOOK_BACK",
+      "group": "look",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "premium-floor-B-6-5",
+      "fov_y": 65
+    },
+    {
+      "id": "16-rear-edge-a",
+      "camera": "REAR_EDGE_A",
+      "group": "edge",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-A-1-1",
+      "fov_y": 65
+    },
+    {
+      "id": "17-rear-edge-d",
+      "camera": "REAR_EDGE_D",
+      "group": "edge",
+      "scene": "02 | Concert Interior",
+      "lighting": "Concert Mode",
+      "seat_id": "rear-grandstand-D-1-10",
+      "fov_y": 65
+    }
+  ]
+}
